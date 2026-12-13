@@ -1,0 +1,80 @@
+/* A short, non-looping illustration cue for the nearest project. The
+   original picture is always the base layer, including in print and with
+   reduced motion. press.css registers the SVG and photo to the same glide. */
+.project-signature {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  article[data-spotlit="true"]:not([hidden]) .project-signature[data-ready] {
+    display: block;
+  }
+  /* A desktop row can have three covers but just one spotlight. Allow
+     deliberate focus on the others. Don't turn a phone tap into a hover. */
+  @media (hover: hover) and (pointer: fine) {
+    .gallery-plate:is(:hover, :focus-visible) > .project-signature[data-ready] {
+      display: block;
+    }
+  }
+  /* display:none above cancels all child animations on exit and resets
+     their starting phase for the next visit; no timers or scroll handlers. */
+  .project-signature .signature-motion {
+    transform-box: view-box;
+    transform-origin: 0 0;
+    animation: var(--sig-motion) both;
+    animation-delay: var(--sig-delay, 0ms);
+  }
+  .signature-ripple { --sig-motion: sig-water 1880ms ease-out 2; }
+  .signature-glint { --sig-motion: sig-glint 1890ms ease-in-out 2; }
+  .signature-sweep { --sig-motion: sig-sweep 3600ms linear; }
+  .signature-contact { --sig-motion: sig-contact 620ms ease-out; }
+  .signature-pad, .signature-led { --sig-motion: sig-beat 1380ms ease-out 2.5; }
+  .signature-pad { --sig-peak: .55; }
+  .signature-depth { --sig-motion: sig-depth 1780ms linear 2; }
+  .signature-quake { --sig-motion: sig-quake 1780ms ease-out 2; }
+}
+
+@media (forced-colors: active) {
+  .gallery-plate > .project-signature { display: none !important; }
+}
+
+@keyframes sig-water {
+  0% { transform: scale(.12); opacity: 0; }
+  14% { opacity: .98; }
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes sig-glint {
+  0% { stroke-dashoffset: 54; opacity: 0; }
+  30% { opacity: .94; }
+  87%, 100% { stroke-dashoffset: -300; opacity: 0; }
+}
+@keyframes sig-sweep {
+  from { transform: rotate(0); opacity: 0; }
+  5%, 95% { opacity: .94; }
+  to { transform: rotate(360deg); opacity: 0; }
+}
+@keyframes sig-contact {
+  from { transform: scale(1); opacity: 0; }
+  12% { opacity: .94; }
+  to { transform: scale(1.88); opacity: 0; }
+}
+@keyframes sig-beat {
+  0%, 40%, 100% { opacity: 0; }
+  7% { opacity: var(--sig-peak, 1); }
+}
+@keyframes sig-depth {
+  0% { stroke-dashoffset: 20; opacity: 0; }
+  8% { opacity: 1; }
+  27%, 100% { stroke-dashoffset: -73; opacity: 0; }
+}
+@keyframes sig-quake {
+  0% { transform: scale(.14); opacity: 0; }
+  10% { opacity: .96; }
+  85%, 100% { transform: scale(1); opacity: 0; }
+}

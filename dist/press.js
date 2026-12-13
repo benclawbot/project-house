@@ -1,88 +1,112 @@
-// A scroll crossing starts a complete print pass. Playback is timed, not scrubbed:
-// even a short swipe or a fast flick leaves a visible animation after scrolling stops.
+// The mount never moves or vanishes. Its print drifts in response to the
+// actual scroll position, so even a slow drag or its reversal is visible.
 export function wirePress(root, selector = '.press-plate .press-frame') {
   const motion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
   const viewport = window.visualViewport;
-  let queued = 0;
+  const cards = 'article[data-project-id], .press-room';
+  let pending = 0;
   let frames = [];
-  let needsScan = true;
-  const clear = frame => {
-    if (frame.hasAttribute('data-print')) frame.removeAttribute('data-print');
-  };
-  const show = frame => {
-    if (frame.dataset.print !== 'shown') frame.dataset.print = 'shown';
-  };
+  let rescan = true;
+  let spot = null;
+  let preference = null;
+  let preferenceOrigin;
+
+  function spotlight(card) {
+    if (card === spot) return;
+    spot?.removeAttribute('data-spotlit');
+    if (card) card.dataset.spotlit = 'true';
+    spot = card;
+  }
+
   function measure() {
-    queued = 0;
-    if (needsScan) {
-      frames = Array.from(root.querySelectorAll(selector));
-      needsScan = false;
-    }
-    if (motion?.matches) {
-      frames.forEach(clear);
-      return;
+    pending = 0;
+    if (rescan) {
+      frames = Array.from(root.querySelectorAll(selector), frame => ({
+        frame, card: frame.closest(cards)
+      })).filter(item => item.card);
+      rescan = false;
     }
     const height = viewport?.height || window.innerHeight;
-    const offset = viewport?.offsetTop || 0;
-    const scroller = document.scrollingElement || document.documentElement;
-    const end = scroller.scrollHeight - scroller.clientHeight - window.scrollY <= 2;
-    const bounds = frames.map(frame => frame.getBoundingClientRect());
-    const first = bounds.find(rect => rect.height > 0);
-    // All geometry is read before mutations. The opening row, direct links,
-    // keyboard focus and failed-image labels must never wait for a scroll.
-    frames.forEach((frame, i) => {
-      const rect = bounds[i];
-      const top = rect.top - offset;
-      if (!rect.height) { clear(frame); return; }
-      if (rect.top <= first.top + 4 || rect.bottom <= offset ||
-          frame.closest('[data-linked="true"]') ||
-          frame.closest('article,.press-room')?.contains(document.activeElement)) {
-        show(frame);
-        return;
+    const width = viewport?.width || window.innerWidth;
+    const top = viewport?.offsetTop || 0;
+    const left = viewport?.offsetLeft || 0;
+    const line = top + height * .48;
+    const reduced = motion?.matches;
+    const scroll = window.scrollY + top;
+
+    // Let keyboard focus and a freshly opened permalink win initially.
+    // A deep-link heading can retain focus for the entire visit: don't
+    // let it lock the spot to the old print once the reader scrolls on.
+    if (preferenceOrigin == null) preferenceOrigin = scroll;
+    if (Math.abs(scroll - preferenceOrigin) > 24) preference = null;
+
+    // Keep all geometry reads ahead of writes, including those on Find.
+    let best, incumbent, preferred;
+    for (const item of frames) {
+      const rect = item.frame.getBoundingClientRect();
+      item.progress = null;
+      if (!rect.height || !rect.width || rect.bottom <= top || rect.top >= top + height ||
+          rect.right <= left || rect.left >= left + width) continue;
+      const center = rect.top + rect.height / 2;
+      item.distance = Math.abs(center - line);
+      if (item.card === preference) preferred = item;
+      if (item.card === spot) incumbent = item;
+      if (!best || item.distance < best.distance) best = item;
+      if (!reduced) {
+        const progress = (line - center) / Math.max(1, height * .36);
+        item.progress = Math.max(-1, Math.min(1, progress)).toFixed(4);
       }
-      const state = frame.dataset.print;
-      // Rearm only once the entire frame is below the screen. Small reversals
-      // and mobile browser chrome changes must not interrupt an active pass.
-      if (top > height + 8) {
-        if (state !== 'ready') frame.dataset.print = 'ready';
-        return;
+    }
+
+    // Require a clear win at row boundaries, particularly when Chrome's
+    // address bar is sliding or an image has just finished decoding.
+    if (incumbent && incumbent.distance <= best.distance + 20) best = incumbent;
+    spotlight((preferred || best)?.card || null);
+    for (const { frame, progress } of frames) {
+      if (progress === null) {
+        if (frame.style.getPropertyValue('--glide-progress')) frame.style.removeProperty('--glide-progress');
+      } else if (frame.style.getPropertyValue('--glide-progress') !== progress) {
+        frame.style.setProperty('--glide-progress', progress);
       }
-      if (state === 'shown' || state === 'printing') return;
-      const image = frame.querySelector('img');
-      if (!image || (image.complete && !image.naturalWidth)) { show(frame); return; }
-      const trigger = Math.min(height * 0.78, top + offset + window.scrollY - 16);
-      if ((!end && top > trigger) || !image.complete) {
-        if (state !== 'ready') frame.dataset.print = 'ready';
-        return;
-      }
-      frame.dataset.print = 'printing';
-    });
-  }
-  function queue() {
-    if (!queued) queued = requestAnimationFrame(measure);
-  }
-  function scan() { needsScan = true; queue(); }
-  function finish(event) {
-    if (event.animationName === 'house-ink-pull' && event.target.dataset.print === 'printing') {
-      show(event.target);
     }
   }
-  const scrollEvents = [[window,'scroll'],[window,'resize'],[window,'pageshow'],
-    [viewport,'resize'],[viewport,'scroll'],[motion,'change']];
-  for (const [target, type] of scrollEvents) target?.addEventListener?.(type,queue,{passive:true});
-  const events = [['load',queue],['error',queue],['animationend',finish],
-    ['input',scan],['focusin',queue],['focusout',queue]];
-  for (const [type, fn] of events) root.addEventListener(type,fn,true);
+
+  function queue() {
+    if (!pending) pending = requestAnimationFrame(measure);
+  }
+  function scan() { rescan = true; queue(); }
+  function prefer(event) {
+    if (event.type === 'pointermove' && event.pointerType !== 'mouse') return;
+    const card = event.type === 'focusout' ? null : event.target.closest?.(cards);
+    // Merely passing over whitespace shouldn't interfere with keyboard focus.
+    if (event.type === 'pointermove' && !card) return;
+    if (preference === card && event.type === 'pointermove') return;
+    preference = card;
+    preferenceOrigin = null;
+    queue();
+  }
+
+  const listeners = [
+    [window, 'scroll'], [window, 'resize'], [window, 'pageshow'],
+    [viewport, 'scroll'], [viewport, 'resize'], [motion, 'change']
+  ];
+  for (const [target, type] of listeners) target?.addEventListener?.(type, queue, {passive:true});
+  const events = [['load',queue], ['error',queue], ['input',scan],
+    ['focusin',prefer], ['focusout',prefer], ['pointermove',prefer]];
+  for (const [type, fn] of events) root.addEventListener(type, fn, {capture:true, passive:true});
   const observer = window.MutationObserver && new MutationObserver(scan);
-  observer?.observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-  // The router restores scroll and focus synchronously just after mounting.
-  // Sample at the next frame, rather than animating from the previous route's scroll.
+  observer?.observe(root, {subtree:true, childList:true, attributes:true, attributeFilter:['hidden']});
+  const resize = window.ResizeObserver && new ResizeObserver(queue);
+  resize?.observe(root);
+  // The router restores position and focus synchronously after mounting.
   queue();
   return () => {
-    cancelAnimationFrame(queued);
+    cancelAnimationFrame(pending);
     observer?.disconnect();
-    for (const [target,type] of scrollEvents) target?.removeEventListener?.(type,queue);
-    for (const [type,fn] of events) root.removeEventListener(type,fn,true);
-    frames.forEach(clear);
+    resize?.disconnect();
+    for (const [target, type] of listeners) target?.removeEventListener?.(type, queue);
+    for (const [type, fn] of events) root.removeEventListener(type, fn, true);
+    spotlight(null);
+    for (const {frame} of frames) frame.style.removeProperty('--glide-progress');
   };
 }

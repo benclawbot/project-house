@@ -14,7 +14,7 @@ Serve the static `dist` directory; there is no framework or build step.
 python3 -m http.server 8000 --directory dist
 ```
 
-Open `http://localhost:8000`. Links like `#/games/rosso-corsa` work on any static host. Keyboard navigation and reduced-motion preferences are supported.
+Open `http://localhost:8000`. Links like `#/games/rosso-corsa` work on any static host. Artwork glides with the scroll, the nearest card is highlighted, and selected illustrations animate in place. Keyboard navigation and reduced-motion preferences are supported; covers never depend on animation to appear.
 
 ## Maintainers
 

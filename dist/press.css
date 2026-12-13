@@ -24,44 +24,89 @@ body[data-view=home] .brand span{color:var(--press-red);text-transform:none;lett
  .press-copy{position:static;width:auto;translate:none;padding:15px 15px 17px}
  .press-copy p{max-width:32em}
 }
-/* Print pass. The moving layer is a sheet over the picture, never the link
-   itself. The artwork is opaque and usable by default, even without JS. */
-.press-frame{position:relative;isolation:isolate}
-@media (prefers-reduced-motion:no-preference) {
-  :is(.press-frame,[data-print-frame]):is([data-print=ready],[data-print=printing]){
-    overflow:hidden;
+
+/* Each print keeps a fixed frame. The rule and shadow never cover a link
+   or affect layout. A room's ink carries through to its entries in Find. */
+.press-frame, .gallery-plate[data-print-frame] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+}
+.press-plate[data-room=ai], .gallery-project[data-collection=ai] { --print-ink: #1541be; }
+.press-plate[data-room=games], .gallery-project[data-collection=games] { --print-ink: #ff735d; }
+.press-plate[data-room=creative], .gallery-project[data-collection=creative] { --print-ink: #8c225a; }
+.press-plate[data-room=research], .gallery-project[data-collection=research] { --print-ink: #92360f; }
+.press-frame::before, .gallery-plate[data-print-frame]::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 3;
+  height: 3px;
+  background: var(--print-ink, var(--accent, #b91b12));
+  pointer-events: none;
+  transform-origin: left;
+  transform: scaleX(0);
+}
+[data-spotlit=true] > :is(.press-frame,.gallery-plate)::before { transform: scaleX(1); }
+.press-room[data-spotlit=true], .gallery-project[data-spotlit=true] > .gallery-plate {
+  box-shadow: 0 8px 14px -5px rgb(44 23 16 / .35), 0 2px 4px rgb(31 18 13 / .13);
+}
+.gallery[data-room=games] .gallery-project[data-spotlit=true] > .gallery-plate {
+  box-shadow: 0 8px 14px -3px #000a, 0 2px 4px #0006;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .press-room, .gallery-plate[data-print-frame] {
+    transition: box-shadow 220ms ease-out;
   }
-  :is(.press-frame,[data-print-frame]):is([data-print=ready],[data-print=printing])::before{
-    content:"";
-    position:absolute;
-    pointer-events:none;
-    z-index:2;
-    inset:-15% -24% -15% -12%;
-    border-left:6px solid var(--accent,var(--press-red,#b91b12));
-    background:linear-gradient(90deg,
-      var(--mount,#e5d6c8) 0 1.4%,transparent 1.4% 1.8%,
-      var(--mount,#e5d6c8) 1.8% 100%);
-    transform:translateX(100%) skewX(-10deg);
+  .press-frame::before, .gallery-plate[data-print-frame]::before {
+    transition: transform 220ms cubic-bezier(.22,.7,.2,1);
   }
-  :is(.press-frame,[data-print-frame])[data-print=ready]::before{
-    transform:translateX(0) skewX(-10deg);
-    opacity:.84;
+  /* The photographed spreads have ample vertical bleed. Extend their
+     image box instead of zooming into the open book horizontally. */
+  .press-frame {
+    --travel: clamp(15px, 5.3vw, 31px);
   }
-  :is(.press-frame,[data-print-frame])[data-print=printing]::before{
-    animation:house-ink-pull 620ms cubic-bezier(.32,.05,.17,1) backwards;
+  .press-frame > img {
+    position: absolute;
+    top: calc(-1 * var(--travel));
+    height: calc(100% + 2 * var(--travel));
+    transform: translate3d(0,calc(var(--glide-progress,0) * var(--travel)),0);
   }
-  :is(.press-frame,[data-print-frame])[data-print=printing] > img{
-    animation:house-print-settle 600ms cubic-bezier(.19,.68,.2,1) backwards;
+  @media (max-width:720px) {
+    /* Keep the original right-page crop and only translate the print. */
+    .press-frame > img {
+      top: 0;
+      height: 100%;
+      scale: none;
+      transform: translate3d(0,calc(var(--glide-progress,0) * var(--travel)),0) scale(1.4);
+    }
   }
-  @keyframes house-ink-pull{
-    0%{transform:translateX(0) skewX(-10deg);opacity:.84}
-    40%{opacity:1}
-    100%{transform:translateX(100%) skewX(-10deg);opacity:1}
+  /* Banners, screenshots and vector titles keep their *entire* original
+     rectangle. The paper above/below provides travel without losing type. */
+  .gallery-plate[data-print-frame] {
+    --travel: clamp(12px, 3.8vw, 19px);
+    --mount-pad: calc(var(--travel) + 3px);
+    box-sizing: content-box;
+    padding-block: var(--mount-pad);
   }
-  @keyframes house-print-settle{
-    from{transform:translate3d(-3%,2%,0) scale(1.12)}
-    to{transform:translate3d(0,0,0) scale(1)}
+  .gallery-plate[data-print-frame] > :is(img,.project-signature) {
+    top: var(--mount-pad);
+    bottom: auto;
+    height: calc(100% - 2 * var(--mount-pad));
+    transform-origin: center;
+    transform: translate3d(0,calc(var(--glide-progress,0) * var(--travel)),0) scale(var(--print-scale,1));
   }
-  .press-room:focus-within .press-frame::before,
-  [data-project-id]:focus-within [data-print-frame]::before{display:none}
+  /* Only the three text-free editorial photographs can run full bleed.
+     Their registered animated details follow precisely the same transform. */
+  :is([data-project-id=pressure-deck],[data-project-id=darkroom],[data-project-id=photo-review])
+  > .gallery-plate[data-art-kind=editorial] {
+    --mount-pad: 0px;
+    --travel: 7.5%;
+    --print-scale: 1.16;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .press-room, .gallery-plate[data-print-frame],
+  .press-frame::before, .gallery-plate[data-print-frame]::before { transition: none !important; }
 }

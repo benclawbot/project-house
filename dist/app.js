@@ -1,6 +1,7 @@
-import {wirePress} from './press.js?v=9';
+import {wirePress} from './press.js?v=10';
+import {wireSignatures} from './signatures.js?v=10';
 import {projects} from './catalog.js';
-import {renderGallery} from './gallery.js';
+import {renderGallery} from './gallery.js?v=10';
 import {artwork} from './artwork.js?v=9';
 const app=document.querySelector('#app'),home=app.firstElementChild.cloneNode(true);
 const rooms={ai:['AI & developer tools','AI & tools','medusa'],games:['Games & simulations','Games','rosso-corsa'],creative:['Creative tools','Creative','pressure-deck'],research:['Markets & research','Research','faultlight']};
@@ -21,6 +22,11 @@ function pathFor(p){return '#/'+p.room+'/'+encodeURIComponent(p.id);}
 function searchable(p){return [p.name,p.category,p.description,p.id,p.repo?.split('/').pop(),p.fork?'fork':'',p.site?'live site':'',p.repo?'github':''].join(' ').toLowerCase().normalize('NFKD');}
 function getState(){try{const [room,key]=location.hash.replace(/^#\/?/,'').split('/');return [room??'',key?decodeURIComponent(key):''];}catch{return ['',''];}}
 function preservePosition(key){previousScroll.set(key,window.scrollY);}
+function wireGalleryMotion(section){
+  const stopSignatures=wireSignatures(section);
+  const stopGlide=wirePress(section,'[data-print-frame]');
+  return ()=>{stopGlide?.();stopSignatures?.();};
+}
 function render({first=false}={}){
   const [key,id]=getState();const route=own(rooms,key)||key==='find'?key:'';const concrete=route+':'+id;
   let projectHeading=null,projectCard=null;
@@ -31,7 +37,7 @@ function render({first=false}={}){
     const items=[...projects].sort((a,b)=>Number(!!a.fork)-Number(!!b.fork)||collator.compare(a.name,b.name));
     const gallery=renderGallery(section,{room:'find',title:'Find a project',projects:items,actions,pathFor,artwork,searchable,filterState});
     indexRender=gallery?.input;
-    cleanup=wirePress(section,'[data-print-frame]');
+    cleanup=wireGalleryMotion(section);
     document.title='Find a project · The Project House';
   }
   else if(!route){app.append(home.cloneNode(true));cleanup=wirePress(app);document.title='The Project House · @benclawbot';}
@@ -50,7 +56,7 @@ function render({first=false}={}){
       projectHeading=projectCard?.querySelector('h2')??null;
       if(projectCard)projectCard.dataset.linked='true';
     }
-    cleanup=wirePress(section,'[data-print-frame]');
+    cleanup=wireGalleryMotion(section);
     document.title=(selected?.name||rooms[route][0])+' · The Project House';
   }
   previousProject=concrete;

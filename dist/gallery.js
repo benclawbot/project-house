@@ -15,6 +15,7 @@ function makePlate(item, art, destinations, permalink, index) {
   const target = destinations.querySelector('.action-live') || destinations.querySelector('a');
   const plate = element('a', 'gallery-plate');
   plate.setAttribute('data-print-frame', '');
+  if (art?.kind) plate.dataset.artKind = art.kind;
   plate.href = target?.href || permalink;
   if (target) {
     plate.target = target.target;
