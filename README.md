@@ -1,4 +1,4 @@
-[![The Project House: four galleries.](./dist/assets/atrium.webp)](https://project-house.benclawbot.chatgpt.site/)
+[![The Project House: the Exhibition Press entrance.](./dist/assets/press-creative.webp)](https://project-house.benclawbot.chatgpt.site/)
 
 # The Project House
 

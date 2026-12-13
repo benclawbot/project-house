@@ -1,3 +1,4 @@
+import {wirePress} from './press.js';
 import {projects} from './catalog.js';
 import {renderStudio} from './scene-studio.js';
 import {renderLab} from './scene-lab.js';
@@ -39,7 +40,7 @@ function render({first=false}={}){
   if(!first&&previousProject)preservePosition(previousProject);
   cleanup?.();cleanup=null;indexRender=null;app.replaceChildren();app.dataset.view=route||'home';document.body.dataset.view=route||'home';
   if(route==='find'){app.append(findPage());document.title='Find a project · The Project House';}
-  else if(!route){app.append(home.cloneNode(true));document.title='The Project House · @benclawbot';}
+  else if(!route){app.append(home.cloneNode(true));wirePress(app);document.title='The Project House · @benclawbot';}
   else{
     const preferred=priority[route]??[];const rank=id=>preferred.includes(id)?preferred.indexOf(id):preferred.length;
     const list=projects.filter(x=>x.room===route).sort((a,b)=>rank(a.id)-rank(b.id)||collator.compare(a.name,b.name));
