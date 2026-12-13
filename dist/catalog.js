@@ -964,7 +964,7 @@ export const projects = [
     "name": "Project Follow-up Radar",
     "description": "Track project status and work through a follow-up checklist.",
     "repo": "https://github.com/benclawbot/Project-follow-up-radar",
-    "site": null,
+    "site": "https://project-radar-tom.benclawbot.chatgpt.site",
     "category": "Productivity, Work & Knowledge"
   },
   {
