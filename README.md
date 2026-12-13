@@ -1,0 +1,28 @@
+[![The Project House: the Exhibition Press entrance.](./dist/assets/press-creative.webp)](https://project-house.benclawbot.chatgpt.site/)
+
+# The Project House
+
+**[Enter the portfolio](https://project-house.benclawbot.chatgpt.site/)**
+
+An interactive exhibition of @benclawbot’s public projects, in four rooms: AI and developer tools, games and simulations, creative tools, and markets and research. Scroll through the illustrated gallery in each room or search the full index. GitHub opens the source; Open site is shown only for a verified public site.
+
+## Run locally
+
+Serve the static `dist` directory; there is no framework or build step.
+
+```sh
+python3 -m http.server 8000 --directory dist
+```
+
+Open `http://localhost:8000`. Links like `#/games/rosso-corsa` work on any static host. Keyboard navigation and reduced-motion preferences are supported.
+
+## Maintainers
+
+The project index is in `dist/catalog.js`. Confirm that a live Site is public before listing it. Artwork includes verified project banners, game or app imagery, and separately identified editorial covers. See [artwork credits](./docs-artwork.tsv) for provenance.
+
+For a new public project:
+
+1. Pick its room in `dist/catalog.js` and keep the project ID stable.
+2. Add its real banner or a labeled illustrated cover to the local artwork index.
+3. Link the public Site and GitHub repository where applicable, and add the project to the matching section of the GitHub profile README.
+4. Check the project’s image, permalink and destination links in the live gallery at phone and desktop widths. Keep private projects out of both public indexes.

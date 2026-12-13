@@ -25,14 +25,13 @@ body[data-view=home] .brand span{color:var(--press-red);text-transform:none;lett
  .press-copy p{max-width:32em}
 }
 @media (prefers-reduced-motion:no-preference){
- @keyframes press-uncover{from{clip-path:inset(0 0 20% 0);opacity:.47}to{clip-path:inset(0);opacity:1}}
- @supports (animation-timeline:view()) {
-   .press-frame{view-timeline-name:--plate-entry}
-   .press-plate:not(:first-child) .press-frame img{
-     animation:press-uncover linear both;
-     animation-timeline:--plate-entry;
-     animation-range:entry 0% entry 65%;
-   }
+ :is(.press-frame,[data-print-frame]){clip-path:inset(0 var(--unprinted, 0%) 0 0)}
+ /* Prevent a flash of unrevealed artwork before the app initializes.
+    If scripts never load, links still work and the plates appear on their own. */
+ .press-plate:not(:first-child) .press-frame:not([style]){
+   clip-path:inset(0 100% 0 0);
+   animation:press-fail-open 0s 1.2s forwards;
  }
- .press-plate.is-revealing .press-frame img{animation:press-uncover .34s cubic-bezier(.2,.6,.3,1) both}
+ @keyframes press-fail-open{to{clip-path:none}}
+ .press-room:focus-within :is(.press-frame,[data-print-frame]){clip-path:none}
 }

@@ -1,0 +1,698 @@
+THE PROJECT HOUSE | Gallery artwork credits
+
+Repository banners and site artwork belong to their respective authors.
+The five covers marked “Fork / Editorial cover” are portfolio illustrations, not screenshots.
+Raster previews may be resized or re-encoded. The jcode still is the opening frame of the demo.
+
+Medusa — https://github.com/benclawbot/Medusa/blob/main/assets/medusa-banner.png
+Zeus — https://github.com/benclawbot/Zeus/blob/main/docs/assets/zeus-hero-banner.webp
+FastBot — https://github.com/benclawbot/FastBot/blob/master/assets/project-house-hero.svg
+Open Brain — https://github.com/benclawbot/open-brain/blob/master/docs/assets/openbrain-hero.png
+Personal AI Evaluator — https://github.com/benclawbot/personal-ai-evaluator/blob/main/assets/project-house-hero.svg
+iAgent Windows — https://github.com/benclawbot/iAgent-windows/blob/main/assets/iagent-windows-banner.svg
+Pi Mobile — https://github.com/benclawbot/pi-mobile/blob/master/assets/pi-mobile-banner.svg
+Pi Agent Optimus — https://github.com/benclawbot/Pi-Agent-Optimus/blob/master/assets/project-house-hero.svg
+Claude Harness — https://github.com/benclawbot/Claude-Harness/blob/master/assets/claude-harness-banner.svg
+AI Harness — https://github.com/benclawbot/AI-Harness/blob/main/assets/ai-harness-banner.svg
+agent-commit — https://github.com/benclawbot/agent-commit/blob/main/assets/agent-commit-banner.svg
+ChatGPT Goal Extension — https://github.com/benclawbot/ChatGPT-goal-extension/blob/main/assets/chatgpt-goals-banner.svg
+Codex Semantic Router — https://github.com/benclawbot/Codex-semantic-router/blob/main/assets/project-house-hero.svg
+Deterministic Agent — https://github.com/benclawbot/deterministic-agent/blob/main/assets/project-house-hero.svg
+Fable 5 Universal Prompt — https://github.com/benclawbot/fable-5-universal-system-prompt/blob/main/assets/fable-5-system-prompt-banner.svg
+Harness Extensions — https://github.com/benclawbot/harness-extensions/blob/master/assets/project-house-hero.svg
+Hermes Skills — https://github.com/benclawbot/hermes-skills/blob/main/assets/hermes-skills-banner.svg
+Outcome OS — https://github.com/benclawbot/Outcome-OS/blob/main/assets/outcome-os-banner.svg
+Planf3 ChatGPT PKCE — https://github.com/benclawbot/planf3-chatgpt-pkce/blob/main/assets/project-house-hero.svg
+Recursive Self-Improvement — https://github.com/benclawbot/Recursive-Self-Improvement/blob/master/assets/project-house-hero.svg
+HTML Specs — https://github.com/benclawbot/HTML-specs/blob/main/assets/html-specs-banner.svg
+Portfolio OS — https://github.com/benclawbot/Portfolio-OS/blob/main/assets/portfolio-os-banner.svg
+12 Prompts — https://github.com/benclawbot/12-prompts/blob/main/assets/project-house-hero.svg
+UniAPI Connector — https://github.com/benclawbot/uniapi-connector/blob/main/assets/uniapi-connector-banner.svg
+Autonomos — https://github.com/benclawbot/autonomos/blob/master/assets/autonomos-banner.svg
+FlashMarket — https://github.com/benclawbot/flashmarket/blob/master/logo.jpg
+FlashClaw — https://github.com/benclawbot/flashclaw/blob/master/assets/flashclaw-banner.svg
+Android App Factory — https://github.com/benclawbot/android_app_factory/blob/master/assets/android-app-factory-banner.svg
+Offline Survival Chatbot — https://github.com/benclawbot/Offline-survival-chatbot/blob/main/.github/social-preview-v3.jpg
+Hermes Agent Mobile — https://github.com/benclawbot/Hermes-Agent-Mobile-HAM/blob/HEAD/docs/assets/readme/ham-hero.png
+Context Mode — Original editorial illustration for The Project House
+DeepSeek Harness — Original editorial illustration for The Project House
+Hermes Agent — https://github.com/benclawbot/hermes-agent/blob/HEAD/assets/banner.png
+Hermes LCM — https://github.com/benclawbot/hermes-lcm/blob/HEAD/banner.png
+howcode — https://github.com/user-attachments/assets/1d7e0599-9509-48a9-948f-23dd381aedb5
+jcode — https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-memory-demo.webp
+Kilo Code — https://github.com/user-attachments/assets/bdb0c174-b9fd-40ad-a47b-f3aab9b54e8d
+OpenCode Attachments — https://github.com/benclawbot/opencode-all-attachments/blob/HEAD/packages/web/src/assets/lander/screenshot.png
+Planf3 — https://github.com/benclawbot/planf3/blob/HEAD/images/meta-skill-v5-multiplier-grid.png
+RTK — Original editorial illustration for The Project House
+Skills — https://github.com/benclawbot/skills/blob/HEAD/assets/skills-banner.svg
+Rosso Corsa — https://github.com/benclawbot/rosso-corsa/blob/main/docs/banner.webp
+Apex World Circuit — https://github.com/benclawbot/apex-world-circuit/blob/main/assets/project-house-cover.webp
+Prism Strike — https://github.com/benclawbot/prism-strike/blob/main/assets/project-house-cover.webp
+Whitefall — https://github.com/benclawbot/Whitefall/blob/main/docs/images/hero.jpg
+Little Leaps — https://little-leaps-trails.benclawbot.chatgpt.site/art/pan0.webp
+Slingshot Siege — https://github.com/benclawbot/Slingshot-siege/blob/main/assets/project-house-cover.webp
+Salt Meadow — https://github.com/benclawbot/Meadows/blob/main/assets/project-house-cover.webp
+Tie Breaker — https://github.com/benclawbot/Tiebreaker/blob/main/docs/images/hero.jpg
+Lawn Defense — https://github.com/benclawbot/Plant-vs-zombies/blob/main/assets/project-house-cover.webp
+God of Small Things — https://github.com/benclawbot/God-of-Small-Things/blob/main/assets/hero-banner.svg
+Helios Accord — https://github.com/benclawbot/Helios-Accord/blob/main/docs/hero.svg
+Minecraft World — https://github.com/benclawbot/Minecraft-World/blob/main/assets/project-house-cover.webp
+Silkwork — https://silkwork-dewfall.benclawbot.chatgpt.site/cover.webp
+Paperclips — https://github.com/benclawbot/paperclips/blob/master/docs/assets/banner.png
+Pressure Deck — https://github.com/benclawbot/pressure-deck/blob/main/banner.svg
+Stillroom — https://github.com/benclawbot/3D-Art-Gallery/blob/main/assets/project-house-hero.svg
+Photo Review — https://github.com/benclawbot/photo-review/blob/main/assets/project-house-hero.svg
+Photobook — https://github.com/benclawbot/photobook-skill/blob/main/assets/project-house-hero.svg
+Sightform — https://sightform-visual-studies.benclawbot.chatgpt.site/assets/space-between.webp
+BrainstormFlow — https://github.com/benclawbot/BrainstormFlow/blob/main/assets/brainstormflow-banner.svg
+CV Maestro — https://github.com/benclawbot/CV-Maestro/blob/main/assets/project-house-hero.svg
+Froidement.ai — https://github.com/benclawbot/Froidement.ai/blob/main/assets/project-house-hero.svg
+DropSync — https://github.com/benclawbot/dropsync-pwa/blob/main/assets/dropsync-banner.svg
+FilesFlow — https://github.com/benclawbot/filesflow/blob/main/assets/filesflow-banner.svg
+WebSend — https://github.com/benclawbot/WebSend/blob/main/assets/websend-banner.svg
+WebSend Landing — https://github.com/benclawbot/websend-landing/blob/main/assets/websend-landing-banner.svg
+Nothing Camera Plus — https://github.com/benclawbot/Nothing-camera-plus/blob/main/assets/project-house-hero.svg
+Bloom Omarchy — https://github.com/benclawbot/Bloom_Omarchy/blob/main/assets/hero-bloom.png
+DarkRoom — https://github.com/benclawbot/DarkRoom/blob/main/assets/project-house-hero.svg
+GitHub Desktop Widget — https://github.com/benclawbot/github-widget-desktop/blob/master/assets/project-house-hero.svg
+GrooveZip — https://github.com/benclawbot/groovezip/blob/main/assets/project-house-hero.svg
+Omarchy Software — https://github.com/benclawbot/omarchy-software/blob/main/assets/project-house-hero.svg
+Preview — https://github.com/benclawbot/Preview/blob/main/docs/preview-hero.png
+Rust VLC — https://github.com/benclawbot/Rust-VLC/blob/main/assets/project-house-hero.svg
+VLC Premiere — https://github.com/benclawbot/VLC-Premiere/blob/master/assets/project-house-hero.svg
+YouTube Playlist Widget — https://github.com/benclawbot/youtube-playlist-player-widget/blob/main/assets/hero.svg
+Zen Browser — https://github.com/benclawbot/zen-browser/blob/HEAD/docs/assets/zen-dark.svg
+Faultlight — https://github.com/benclawbot/faultlight/blob/main/docs/lapis-banner.webp
+TradeIt — https://github.com/benclawbot/tradeit/blob/main/docs/tradeit-banner.webp
+Reach Atlas — https://github.com/benclawbot/reach-atlas/blob/main/assets/project-house-hero.svg
+Future Scope v5 — https://github.com/benclawbot/future-scope-v5/blob/main/assets/future-scope-banner.svg
+Brainstorm Trooper — https://github.com/benclawbot/brainstorm-trooper/blob/main/public/assets/hero-banner.jpeg
+Gather — https://github.com/benclawbot/Gather/blob/main/assets/project-house-hero.svg
+Tempo Planner — https://github.com/benclawbot/ADHD-planner/blob/main/docs/assets/hero.png
+GanttMaker — https://github.com/benclawbot/GanttMaker/blob/master/assets/ganttmaker-banner.svg
+LearnFlow — https://github.com/benclawbot/LearnFlow/blob/main/assets/project-house-hero.svg
+MindDrop 2 — https://github.com/benclawbot/MindDrop2-Opencode/blob/master/assets/minddrop-banner.svg
+PM Command Center — https://github.com/benclawbot/pm-command-center/blob/main/assets/pm-command-center-banner.svg
+Video Meeting Minutes — https://github.com/benclawbot/Video-Meeting-Minutes-Manager/blob/main/assets/project-house-hero.svg
+Meeting Minutes — https://github.com/benclawbot/meeting-minutes/blob/main/assets/meeting-minutes-banner.svg
+OmniCom — https://github.com/benclawbot/OmniCom/blob/main/assets/omnicom-banner.svg
+Swiss Directory — https://github.com/benclawbot/swiss-directory/blob/main/assets/swiss-directory-banner.svg
+ComplyScan — https://github.com/benclawbot/complyscan/blob/main/assets/complyscan-banner.svg
+Claude Trading Bot — https://github.com/benclawbot/Claude-trading-bot/blob/main/assets/btc-trading-bot-banner.svg
+Liquidity Pulse — https://github.com/benclawbot/liquidity-pulse/blob/main/assets/liquidity-pulse-banner.svg
+Inverse Design Tool — https://github.com/benclawbot/inverse-design-tool/blob/master/assets/inverse-design-banner.svg
+CMF Flow Engine — https://github.com/benclawbot/CMF-flow-engine/blob/main/assets/cmf-flow-banner.svg
+Human OS — https://github.com/benclawbot/Human-OS/blob/main/assets/project-house-hero.svg
+Balance AI — https://github.com/benclawbot/Balance-AI/blob/main/assets/images/balance_ai_hero_banner.png
+TrailBlazer — https://github.com/benclawbot/TrailBlazer/blob/main/assets/trailblazer-banner.svg
+Weekender — https://github.com/benclawbot/weekender/blob/main/assets/weekender-banner.svg
+Yoga Flow Builder — https://github.com/benclawbot/yoga-flow-builder/blob/main/assets/yoga-flow-builder-banner.svg
+Velocity Reading — https://github.com/benclawbot/Velocity-reading/blob/main/assets/velocity-banner.svg
+Project Follow-up Radar — https://github.com/benclawbot/Project-follow-up-radar/blob/main/assets/project-house-hero.svg
+RangeBoss — https://github.com/benclawbot/rangeboss/blob/HEAD/assets/rangeboss-banner.svg
+$12 Server Challenge — Original editorial illustration for The Project House
+P vs NP Proofs — Original editorial illustration for The Project House
+
+hermes-agent-mobile-ham
+MIT License
+
+Copyright (c) 2026 HAM contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+hermes-agent
+MIT License
+
+Copyright (c) 2025 Nous Research
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+hermes-lcm (https://github.com/stephenschoettler/hermes-lcm)
+MIT License, as declared in the upstream README
+Copyright Hermes LCM contributors
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+howcode
+MIT License
+
+Copyright (c) 2026 Igor Warzocha
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+jcode
+MIT License
+
+Copyright (c) 2025 Jeremy Huang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+kilocode
+MIT License
+
+Copyright (c) 2025 Kilo Code
+Copyright (c) 2025 opencode
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+opencode-all-attachments
+MIT License
+
+Copyright (c) 2025 opencode
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+planf3
+MIT License
+
+Copyright (c) 2026 IndyDevDan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+skills
+MIT License
+
+Copyright (c) 2026 MiniMax
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+zen-browser
+Mozilla Public License Version 2.0
+==================================
+
+1. Definitions
+--------------
+
+1.1. "Contributor"
+    means each individual or legal entity that creates, contributes to
+    the creation of, or owns Covered Software.
+
+1.2. "Contributor Version"
+    means the combination of the Contributions of others (if any) used
+    by a Contributor and that particular Contributor's Contribution.
+
+1.3. "Contribution"
+    means Covered Software of a particular Contributor.
+
+1.4. "Covered Software"
+    means Source Code Form to which the initial Contributor has attached
+    the notice in Exhibit A, the Executable Form of such Source Code
+    Form, and Modifications of such Source Code Form, in each case
+    including portions thereof.
+
+1.5. "Incompatible With Secondary Licenses"
+    means
+
+    (a) that the initial Contributor has attached the notice described
+        in Exhibit B to the Covered Software; or
+
+    (b) that the Covered Software was made available under the terms of
+        version 1.1 or earlier of the License, but not also under the
+        terms of a Secondary License.
+
+1.6. "Executable Form"
+    means any form of the work other than Source Code Form.
+
+1.7. "Larger Work"
+    means a work that combines Covered Software with other material, in 
+    a separate file or files, that is not Covered Software.
+
+1.8. "License"
+    means this document.
+
+1.9. "Licensable"
+    means having the right to grant, to the maximum extent possible,
+    whether at the time of the initial grant or subsequently, any and
+    all of the rights conveyed by this License.
+
+1.10. "Modifications"
+    means any of the following:
+
+    (a) any file in Source Code Form that results from an addition to,
+        deletion from, or modification of the contents of Covered
+        Software; or
+
+    (b) any new file in Source Code Form that contains any Covered
+        Software.
+
+1.11. "Patent Claims" of a Contributor
+    means any patent claim(s), including without limitation, method,
+    process, and apparatus claims, in any patent Licensable by such
+    Contributor that would be infringed, but for the grant of the
+    License, by the making, using, selling, offering for sale, having
+    made, import, or transfer of either its Contributions or its
+    Contributor Version.
+
+1.12. "Secondary License"
+    means either the GNU General Public License, Version 2.0, the GNU
+    Lesser General Public License, Version 2.1, the GNU Affero General
+    Public License, Version 3.0, or any later versions of those
+    licenses.
+
+1.13. "Source Code Form"
+    means the form of the work preferred for making modifications.
+
+1.14. "You" (or "Your")
+    means an individual or a legal entity exercising rights under this
+    License. For legal entities, "You" includes any entity that
+    controls, is controlled by, or is under common control with You. For
+    purposes of this definition, "control" means (a) the power, direct
+    or indirect, to cause the direction or management of such entity,
+    whether by contract or otherwise, or (b) ownership of more than
+    fifty percent (50%) of the outstanding shares or beneficial
+    ownership of such entity.
+
+2. License Grants and Conditions
+--------------------------------
+
+2.1. Grants
+
+Each Contributor hereby grants You a world-wide, royalty-free,
+non-exclusive license:
+
+(a) under intellectual property rights (other than patent or trademark)
+    Licensable by such Contributor to use, reproduce, make available,
+    modify, display, perform, distribute, and otherwise exploit its
+    Contributions, either on an unmodified basis, with Modifications, or
+    as part of a Larger Work; and
+
+(b) under Patent Claims of such Contributor to make, use, sell, offer
+    for sale, have made, import, and otherwise transfer either its
+    Contributions or its Contributor Version.
+
+2.2. Effective Date
+
+The licenses granted in Section 2.1 with respect to any Contribution
+become effective for each Contribution on the date the Contributor first
+distributes such Contribution.
+
+2.3. Limitations on Grant Scope
+
+The licenses granted in this Section 2 are the only rights granted under
+this License. No additional rights or licenses will be implied from the
+distribution or licensing of Covered Software under this License.
+Notwithstanding Section 2.1(b) above, no patent license is granted by a
+Contributor:
+
+(a) for any code that a Contributor has removed from Covered Software;
+    or
+
+(b) for infringements caused by: (i) Your and any other third party's
+    modifications of Covered Software, or (ii) the combination of its
+    Contributions with other software (except as part of its Contributor
+    Version); or
+
+(c) under Patent Claims infringed by Covered Software in the absence of
+    its Contributions.
+
+This License does not grant any rights in the trademarks, service marks,
+or logos of any Contributor (except as may be necessary to comply with
+the notice requirements in Section 3.4).
+
+2.4. Subsequent Licenses
+
+No Contributor makes additional grants as a result of Your choice to
+distribute the Covered Software under a subsequent version of this
+License (see Section 10.2) or under the terms of a Secondary License (if
+permitted under the terms of Section 3.3).
+
+2.5. Representation
+
+Each Contributor represents that the Contributor believes its
+Contributions are its original creation(s) or it has sufficient rights
+to grant the rights to its Contributions conveyed by this License.
+
+2.6. Fair Use
+
+This License is not intended to limit any rights You have under
+applicable copyright doctrines of fair use, fair dealing, or other
+equivalents.
+
+2.7. Conditions
+
+Sections 3.1, 3.2, 3.3, and 3.4 are conditions of the licenses granted
+in Section 2.1.
+
+3. Responsibilities
+-------------------
+
+3.1. Distribution of Source Form
+
+All distribution of Covered Software in Source Code Form, including any
+Modifications that You create or to which You contribute, must be under
+the terms of this License. You must inform recipients that the Source
+Code Form of the Covered Software is governed by the terms of this
+License, and how they can obtain a copy of this License. You may not
+attempt to alter or restrict the recipients' rights in the Source Code
+Form.
+
+3.2. Distribution of Executable Form
+
+If You distribute Covered Software in Executable Form then:
+
+(a) such Covered Software must also be made available in Source Code
+    Form, as described in Section 3.1, and You must inform recipients of
+    the Executable Form how they can obtain a copy of such Source Code
+    Form by reasonable means in a timely manner, at a charge no more
+    than the cost of distribution to the recipient; and
+
+(b) You may distribute such Executable Form under the terms of this
+    License, or sublicense it under different terms, provided that the
+    license for the Executable Form does not attempt to limit or alter
+    the recipients' rights in the Source Code Form under this License.
+
+3.3. Distribution of a Larger Work
+
+You may create and distribute a Larger Work under terms of Your choice,
+provided that You also comply with the requirements of this License for
+the Covered Software. If the Larger Work is a combination of Covered
+Software with a work governed by one or more Secondary Licenses, and the
+Covered Software is not Incompatible With Secondary Licenses, this
+License permits You to additionally distribute such Covered Software
+under the terms of such Secondary License(s), so that the recipient of
+the Larger Work may, at their option, further distribute the Covered
+Software under the terms of either this License or such Secondary
+License(s).
+
+3.4. Notices
+
+You may not remove or alter the substance of any license notices
+(including copyright notices, patent notices, disclaimers of warranty,
+or limitations of liability) contained within the Source Code Form of
+the Covered Software, except that You may alter any license notices to
+the extent required to remedy known factual inaccuracies.
+
+3.5. Application of Additional Terms
+
+You may choose to offer, and to charge a fee for, warranty, support,
+indemnity or liability obligations to one or more recipients of Covered
+Software. However, You may do so only on Your own behalf, and not on
+behalf of any Contributor. You must make it absolutely clear that any
+such warranty, support, indemnity, or liability obligation is offered by
+You alone, and You hereby agree to indemnify every Contributor for any
+liability incurred by such Contributor as a result of warranty, support,
+indemnity or liability terms You offer. You may include additional
+disclaimers of warranty and limitations of liability specific to any
+jurisdiction.
+
+4. Inability to Comply Due to Statute or Regulation
+---------------------------------------------------
+
+If it is impossible for You to comply with any of the terms of this
+License with respect to some or all of the Covered Software due to
+statute, judicial order, or regulation then You must: (a) comply with
+the terms of this License to the maximum extent possible; and (b)
+describe the limitations and the code they affect. Such description must
+be placed in a text file included with all distributions of the Covered
+Software under this License. Except to the extent prohibited by statute
+or regulation, such description must be sufficiently detailed for a
+recipient of ordinary skill to be able to understand it.
+
+5. Termination
+--------------
+
+5.1. The rights granted under this License will terminate automatically
+if You fail to comply with any of its terms. However, if You become
+compliant, then the rights granted under this License from a particular
+Contributor are reinstated (a) provisionally, unless and until such
+Contributor explicitly and finally terminates Your grants, and (b) on an
+ongoing basis, if such Contributor fails to notify You of the
+non-compliance by some reasonable means prior to 60 days after You have
+come back into compliance. Moreover, Your grants from a particular
+Contributor are reinstated on an ongoing basis if such Contributor
+notifies You of the non-compliance by some reasonable means, this is the
+first time You have received notice of non-compliance with this License
+from such Contributor, and You become compliant prior to 30 days after
+Your receipt of the notice.
+
+5.2. If You initiate litigation against any entity by asserting a patent
+infringement claim (excluding declaratory judgment actions,
+counter-claims, and cross-claims) alleging that a Contributor Version
+directly or indirectly infringes any patent, then the rights granted to
+You by any and all Contributors for the Covered Software under Section
+2.1 of this License shall terminate.
+
+5.3. In the event of termination under Sections 5.1 or 5.2 above, all
+end user license agreements (excluding distributors and resellers) which
+have been validly granted by You or Your distributors under this License
+prior to termination shall survive termination.
+
+************************************************************************
+*                                                                      *
+*  6. Disclaimer of Warranty                                           *
+*  -------------------------                                           *
+*                                                                      *
+*  Covered Software is provided under this License on an "as is"       *
+*  basis, without warranty of any kind, either expressed, implied, or  *
+*  statutory, including, without limitation, warranties that the       *
+*  Covered Software is free of defects, merchantable, fit for a        *
+*  particular purpose or non-infringing. The entire risk as to the     *
+*  quality and performance of the Covered Software is with You.        *
+*  Should any Covered Software prove defective in any respect, You     *
+*  (not any Contributor) assume the cost of any necessary servicing,   *
+*  repair, or correction. This disclaimer of warranty constitutes an   *
+*  essential part of this License. No use of any Covered Software is   *
+*  authorized under this License except under this disclaimer.         *
+*                                                                      *
+************************************************************************
+
+************************************************************************
+*                                                                      *
+*  7. Limitation of Liability                                          *
+*  --------------------------                                          *
+*                                                                      *
+*  Under no circumstances and under no legal theory, whether tort      *
+*  (including negligence), contract, or otherwise, shall any           *
+*  Contributor, or anyone who distributes Covered Software as          *
+*  permitted above, be liable to You for any direct, indirect,         *
+*  special, incidental, or consequential damages of any character      *
+*  including, without limitation, damages for lost profits, loss of    *
+*  goodwill, work stoppage, computer failure or malfunction, or any    *
+*  and all other commercial damages or losses, even if such party      *
+*  shall have been informed of the possibility of such damages. This   *
+*  limitation of liability shall not apply to liability for death or   *
+*  personal injury resulting from such party's negligence to the       *
+*  extent applicable law prohibits such limitation. Some               *
+*  jurisdictions do not allow the exclusion or limitation of           *
+*  incidental or consequential damages, so this exclusion and          *
+*  limitation may not apply to You.                                    *
+*                                                                      *
+************************************************************************
+
+8. Litigation
+-------------
+
+Any litigation relating to this License may be brought only in the
+courts of a jurisdiction where the defendant maintains its principal
+place of business and such litigation shall be governed by laws of that
+jurisdiction, without reference to its conflict-of-law provisions.
+Nothing in this Section shall prevent a party's ability to bring
+cross-claims or counter-claims.
+
+9. Miscellaneous
+----------------
+
+This License represents the complete agreement concerning the subject
+matter hereof. If any provision of this License is held to be
+unenforceable, such provision shall be reformed only to the extent
+necessary to make it enforceable. Any law or regulation which provides
+that the language of a contract shall be construed against the drafter
+shall not be used to construe this License against a Contributor.
+
+10. Versions of the License
+---------------------------
+
+10.1. New Versions
+
+Mozilla Foundation is the license steward. Except as provided in Section
+10.3, no one other than the license steward has the right to modify or
+publish new versions of this License. Each version will be given a
+distinguishing version number.
+
+10.2. Effect of New Versions
+
+You may distribute the Covered Software under the terms of the version
+of the License under which You originally received the Covered Software,
+or under the terms of any subsequent version published by the license
+steward.
+
+10.3. Modified Versions
+
+If you create software not governed by this License, and you want to
+create a new license for such software, you may create and use a
+modified version of this License if you rename the license and remove
+any references to the name of the license steward (except to note that
+such modified license differs from this License).
+
+10.4. Distributing Source Code Form that is Incompatible With Secondary
+Licenses
+
+If You choose to distribute Source Code Form that is Incompatible With
+Secondary Licenses under the terms of this version of the License, the
+notice described in Exhibit B of this License must be attached.
+
+Exhibit A - Source Code Form License Notice
+-------------------------------------------
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+If it is not possible or desirable to put the notice in a particular
+file, then You may include the notice in a location (such as a LICENSE
+file in a relevant directory) where a recipient would be likely to look
+for such a notice.
+
+You may add additional accurate notices of copyright ownership.
+
+Exhibit B - "Incompatible With Secondary Licenses" Notice
+---------------------------------------------------------
+
+  This Source Code Form is "Incompatible With Secondary Licenses", as
+  defined by the Mozilla Public License, v. 2.0.
