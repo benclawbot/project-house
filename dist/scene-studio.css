@@ -148,8 +148,11 @@
     inset 0 0 8px #27180f, inset 0 0 18px #4b3627;
 }
 .studio-games .studio-film {
-  display: flex;
-  background: #2d221a;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  padding: 2px;
+  background: #614d3e;
   border: max(2px, .22vw) solid #1e1611;
   box-shadow: 0 -2px 3px #251406aa, 0 2px 1px #bfab93,
               0 3px 3px #312014, 0 5px 7px #a88e7655;
@@ -162,56 +165,39 @@
   flex: 1;
   text-align: center;
   background: #271e19;
-  border-right: max(2px, .25vw) solid #634f3f;
-  transform: skewX(-15deg);
+  border: 0;
   font-size: max(16px, 1.68vw);
   overflow: hidden;
 }
-.studio-games .studio-frame:first-child { margin-left: -1.7vw; padding-left: 1.7vw; }
-.studio-games .studio-frame:last-child { margin-right: -1.7vw; padding-right: 1.7vw; border-right: none; }
 .studio-games .studio-still {
   display: block;
   height: 8.5vw;
   min-height: 70px;
-  margin-inline: -4vw -2.1vw;
-  transform: skewX(15deg);
+  width: 100%;
   overflow: hidden;
   background: #483b34;
 }
 .studio-games .studio-still .studio-photo { object-position: 67% 55%; transition: transform .28s ease, filter .25s ease; }
 .studio-games .studio-frame .studio-name {
-  transform: skewX(15deg);
-  padding: .22em .3em .42em;
+  padding: .37em .3em .53em;
   margin-inline: 3%;
   margin-top: auto;
   line-height: 1.16;
 }
-.studio-games .studio-frame[aria-current] { box-shadow: inset 0 max(-8px, -.5vw) #ef401e; }
+.studio-games .studio-frame[aria-current] { background: #431e16; box-shadow: inset 0 max(-8px, -.5vw) #ef401e; }
+.studio-games .studio-frame .studio-fork { margin-inline-start: .7em; font-size: .58em; vertical-align: middle; }
 .studio-games .studio-frame[aria-current] .studio-photo { filter: saturate(1.1); }
 .studio-games .studio-frame:focus-visible {
   outline: 4px solid var(--gold);
   outline-offset: -5px;
   z-index: 1;
 }
-.studio-games .studio-index { background: #221c19; --studio-rule: #eed9c451; }
-.studio-games .studio-index-entry > .studio-photo {
-  flex: none;
-  width: clamp(80px, 32%, 128px);
-  height: auto;
-  aspect-ratio: 16 / 9;
-  outline: 1px solid #f6d7b73b;
-  outline-offset: -1px;
-}
-.studio-games .studio-index-entry .studio-name { flex: 1; min-width: 0; }
-.studio-games .studio-index-entry:is(:hover,:focus-visible) > .studio-photo { outline-color: #fbcb7e; }
-.studio-games :is(h2, .studio-index-entry):focus-visible { outline-color: var(--gold); }
-/* Non-illustrated titles use a wider editorial treatment, never another game's art. */
+/* Non-illustrated titles keep a usable caption without a blank stage. */
 .studio-games .studio-race:not(:has(> .studio-photo)) { min-height: 0; }
 .studio-games .studio-race:not(:has(> .studio-photo)) .studio-caption { width: min(95%, 1200px); }
 .studio-games .studio-race:not(:has(> .studio-photo)) .studio-title { font-size: clamp(40px, 7vw, 100px); line-height: .97; }
 .studio-games .studio-race:not(:has(> .studio-photo)) .studio-description { font-size: clamp(18px, 1.8vw, 32px); max-width: 48ch; }
 .studio-games .studio-race:not(:has(> .studio-photo)) .studio-room { margin-bottom: 15px; }
-
 /* Light table: a full-size print plus a stack of smaller contact prints. */
 .studio-creative {
   --live-bg: var(--gold);
@@ -300,7 +286,7 @@
   .studio-games .action { padding-inline: .85em; }
   .studio-games .studio-caption { width: 36%; }
   .studio-games .studio-frame { font-size: 1.85vw; }
-  .studio-games .studio-still { margin-inline: -5vw -2.6vw; }
+  .studio-games .studio-film { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .studio-scene .studio-index { padding-block: 6vw; }
@@ -331,7 +317,7 @@
   .studio-games .project-actions { margin-top: 3vw; gap: 2.4vw; }
   .studio-games .action { font-size: clamp(17px, 4.8vw, 24px); min-height: max(44px, 11.4vw); }
   .studio-games .studio-rack { padding: 2.3vw 2vw; border-inline-width: 2vw; }
-  .studio-games .studio-film { display: grid; }
+  .studio-games .studio-film { grid-template-columns: minmax(0, 1fr); padding: 0; gap: 0; }
   .studio-games .studio-film .studio-frame {
     flex-flow: row;
     align-items: center;

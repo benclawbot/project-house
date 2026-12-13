@@ -112,17 +112,17 @@ function renderGames(scene, state, heading) {
 
   const rack = text('div', 'studio-rack');
   const rail = selector('Choose a game', 'studio-film');
-  // Keep all four previews visible. Other titles have a dedicated, unclipped index.
-  for (const project of projects.slice(0, 4)) {
+  for (const project of projects) {
     const button = choice(project, state, 'studio-frame');
     const shot = text('span', 'studio-still');
     showPhoto(shot, art(project.id));
-    button.append(shot, text('span', 'studio-name', project.name));
+    const name = text('span', 'studio-name', project.name);
+    if (project.fork) name.append(text('span', 'studio-fork', 'Fork'));
+    button.append(shot, name);
     rail.append(button);
   }
   rack.append(rail);
   scene.append(rack);
-  projectIndex(scene, projects.slice(4), state, 'More games & simulations', art);
 }
 
 function renderCreative(scene, state, heading) {
