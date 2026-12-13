@@ -1,43 +1,88 @@
-// One scroll-linked reveal for both mobile and desktop. Only artwork moves;
-// titles and room links stay usable throughout.
+// A scroll crossing starts a complete print pass. Playback is timed, not scrubbed:
+// even a short swipe or a fast flick leaves a visible animation after scrolling stops.
 export function wirePress(root, selector = '.press-plate .press-frame') {
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  if (!window.CSS?.supports('clip-path', 'inset(0 100% 0 0)')) return null;
+  const motion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
   const viewport = window.visualViewport;
-  let raf = 0;
-  function paint() {
-    raf = 0;
+  let queued = 0;
+  let frames = [];
+  let needsScan = true;
+  const clear = frame => {
+    if (frame.hasAttribute('data-print')) frame.removeAttribute('data-print');
+  };
+  const show = frame => {
+    if (frame.dataset.print !== 'shown') frame.dataset.print = 'shown';
+  };
+  function measure() {
+    queued = 0;
+    if (needsScan) {
+      frames = Array.from(root.querySelectorAll(selector));
+      needsScan = false;
+    }
+    if (motion?.matches) {
+      frames.forEach(clear);
+      return;
+    }
     const height = viewport?.height || window.innerHeight;
     const offset = viewport?.offsetTop || 0;
-    const scroller = document.scrollingElement;
-    const atEnd = scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop < 2;
-    const canAnimate = !motion.matches && !atEnd;
-    // Read every rectangle before writes to avoid layout thrashing.
-    const frames = [...root.querySelectorAll(selector)];
+    const scroller = document.scrollingElement || document.documentElement;
+    const end = scroller.scrollHeight - scroller.clientHeight - window.scrollY <= 2;
     const bounds = frames.map(frame => frame.getBoundingClientRect());
-    const first = bounds.find(rect => rect.height>0);
-    const clips = bounds.map(rect => {
-      if (!canAnimate || !rect.height || rect.top <= (first?.top ?? 0) + 6) return '0%';
-      const top = rect.top - offset;
-      const start = Math.min(height * 0.78, top + window.scrollY + offset - 24);
-      const distance = Math.max(72, Math.min(height * 0.24, 240));
-      const progress = Math.min(1, Math.max(0, (start - top) / distance));
-      return ((1-progress)*100).toFixed(2) + '%';
-    });
+    const first = bounds.find(rect => rect.height > 0);
+    // All geometry is read before mutations. The opening row, direct links,
+    // keyboard focus and failed-image labels must never wait for a scroll.
     frames.forEach((frame, i) => {
-      if(frame.style.getPropertyValue('--unprinted') !== clips[i])frame.style.setProperty('--unprinted',clips[i]);
+      const rect = bounds[i];
+      const top = rect.top - offset;
+      if (!rect.height) { clear(frame); return; }
+      if (rect.top <= first.top + 4 || rect.bottom <= offset ||
+          frame.closest('[data-linked="true"]') ||
+          frame.closest('article,.press-room')?.contains(document.activeElement)) {
+        show(frame);
+        return;
+      }
+      const state = frame.dataset.print;
+      // Rearm only once the entire frame is below the screen. Small reversals
+      // and mobile browser chrome changes must not interrupt an active pass.
+      if (top > height + 8) {
+        if (state !== 'ready') frame.dataset.print = 'ready';
+        return;
+      }
+      if (state === 'shown' || state === 'printing') return;
+      const image = frame.querySelector('img');
+      if (!image || (image.complete && !image.naturalWidth)) { show(frame); return; }
+      const trigger = Math.min(height * 0.78, top + offset + window.scrollY - 16);
+      if ((!end && top > trigger) || !image.complete) {
+        if (state !== 'ready') frame.dataset.print = 'ready';
+        return;
+      }
+      frame.dataset.print = 'printing';
     });
   }
-  function queue() { if (!raf) raf = requestAnimationFrame(paint); }
-  const events = [[window,'scroll'],[window,'resize'],[window,'pageshow'],[viewport,'resize'],[viewport,'scroll'],[motion,'change']];
-  for (const [target, event] of events) target?.addEventListener?.(event, queue, {passive:true});
-  const observer = new MutationObserver(queue);
-  observer.observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-  paint();
+  function queue() {
+    if (!queued) queued = requestAnimationFrame(measure);
+  }
+  function scan() { needsScan = true; queue(); }
+  function finish(event) {
+    if (event.animationName === 'house-ink-pull' && event.target.dataset.print === 'printing') {
+      show(event.target);
+    }
+  }
+  const scrollEvents = [[window,'scroll'],[window,'resize'],[window,'pageshow'],
+    [viewport,'resize'],[viewport,'scroll'],[motion,'change']];
+  for (const [target, type] of scrollEvents) target?.addEventListener?.(type,queue,{passive:true});
+  const events = [['load',queue],['error',queue],['animationend',finish],
+    ['input',scan],['focusin',queue],['focusout',queue]];
+  for (const [type, fn] of events) root.addEventListener(type,fn,true);
+  const observer = window.MutationObserver && new MutationObserver(scan);
+  observer?.observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
+  // The router restores scroll and focus synchronously just after mounting.
+  // Sample at the next frame, rather than animating from the previous route's scroll.
   queue();
   return () => {
-    cancelAnimationFrame(raf);
-    observer.disconnect();
-    for (const [target, event] of events) target?.removeEventListener?.(event, queue);
+    cancelAnimationFrame(queued);
+    observer?.disconnect();
+    for (const [target,type] of scrollEvents) target?.removeEventListener?.(type,queue);
+    for (const [type,fn] of events) root.removeEventListener(type,fn,true);
+    frames.forEach(clear);
   };
 }

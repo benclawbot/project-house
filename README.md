@@ -23,6 +23,6 @@ The project index is in `dist/catalog.js`. Confirm that a live Site is public be
 For a new public project:
 
 1. Pick its room in `dist/catalog.js` and keep the project ID stable.
-2. Add its real banner or a labeled illustrated cover to the local artwork index.
+2. Add its distinctive real banner or commission a labeled illustration specific to what the project does. Avoid reusing a room logo or swapping names on a common banner template.
 3. Link the public Site and GitHub repository where applicable, and add the project to the matching section of the GitHub profile README.
-4. Check the project’s image, permalink and destination links in the live gallery at phone and desktop widths. Keep private projects out of both public indexes.
+4. Check the project’s image, permalink and destination links in the live gallery at phone and desktop widths. Test a swipe with motion allowed and confirm artwork stays readable with reduced motion. Keep private projects out of both public indexes.

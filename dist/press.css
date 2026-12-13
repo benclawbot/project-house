@@ -24,14 +24,44 @@ body[data-view=home] .brand span{color:var(--press-red);text-transform:none;lett
  .press-copy{position:static;width:auto;translate:none;padding:15px 15px 17px}
  .press-copy p{max-width:32em}
 }
-@media (prefers-reduced-motion:no-preference){
- :is(.press-frame,[data-print-frame]){clip-path:inset(0 var(--unprinted, 0%) 0 0)}
- /* Prevent a flash of unrevealed artwork before the app initializes.
-    If scripts never load, links still work and the plates appear on their own. */
- .press-plate:not(:first-child) .press-frame:not([style]){
-   clip-path:inset(0 100% 0 0);
-   animation:press-fail-open 0s 1.2s forwards;
- }
- @keyframes press-fail-open{to{clip-path:none}}
- .press-room:focus-within :is(.press-frame,[data-print-frame]){clip-path:none}
+/* Print pass. The moving layer is a sheet over the picture, never the link
+   itself. The artwork is opaque and usable by default, even without JS. */
+.press-frame{position:relative;isolation:isolate}
+@media (prefers-reduced-motion:no-preference) {
+  :is(.press-frame,[data-print-frame]):is([data-print=ready],[data-print=printing]){
+    overflow:hidden;
+  }
+  :is(.press-frame,[data-print-frame]):is([data-print=ready],[data-print=printing])::before{
+    content:"";
+    position:absolute;
+    pointer-events:none;
+    z-index:2;
+    inset:-15% -24% -15% -12%;
+    border-left:6px solid var(--accent,var(--press-red,#b91b12));
+    background:linear-gradient(90deg,
+      var(--mount,#e5d6c8) 0 1.4%,transparent 1.4% 1.8%,
+      var(--mount,#e5d6c8) 1.8% 100%);
+    transform:translateX(100%) skewX(-10deg);
+  }
+  :is(.press-frame,[data-print-frame])[data-print=ready]::before{
+    transform:translateX(0) skewX(-10deg);
+    opacity:.84;
+  }
+  :is(.press-frame,[data-print-frame])[data-print=printing]::before{
+    animation:house-ink-pull 620ms cubic-bezier(.32,.05,.17,1) backwards;
+  }
+  :is(.press-frame,[data-print-frame])[data-print=printing] > img{
+    animation:house-print-settle 600ms cubic-bezier(.19,.68,.2,1) backwards;
+  }
+  @keyframes house-ink-pull{
+    0%{transform:translateX(0) skewX(-10deg);opacity:.84}
+    40%{opacity:1}
+    100%{transform:translateX(100%) skewX(-10deg);opacity:1}
+  }
+  @keyframes house-print-settle{
+    from{transform:translate3d(-3%,2%,0) scale(1.12)}
+    to{transform:translate3d(0,0,0) scale(1)}
+  }
+  .press-room:focus-within .press-frame::before,
+  [data-project-id]:focus-within [data-print-frame]::before{display:none}
 }
