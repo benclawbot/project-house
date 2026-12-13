@@ -730,7 +730,7 @@ export const projects = [
     "name": "Faultlight",
     "description": "Slice an interactive globe to see the depths of 23,562 earthquakes from the USGS catalog.",
     "repo": "https://github.com/benclawbot/faultlight",
-    "site": null,
+    "site": "https://faultlight.benclawbot.chatgpt.site",
     "category": "Markets, Forecasting & Research"
   },
   {
@@ -836,9 +836,9 @@ export const projects = [
     "id": "meeting-minutes",
     "room": "research",
     "name": "Meeting Minutes",
-    "description": "Experimental meeting-transcription and minutes workflow derived from MeetingMind.",
+    "description": "Transcribe recordings and draft meeting minutes. The public app requires your own ChatGPT sign-in for processing.",
     "repo": "https://github.com/benclawbot/meeting-minutes",
-    "site": null,
+    "site": "https://meeting-minutes.benclawbot.chatgpt.site",
     "category": "Productivity, Work & Knowledge"
   },
   {
@@ -910,7 +910,7 @@ export const projects = [
     "name": "Human OS",
     "description": "Keep daily reflections, personal experiments and weekly reviews on your own device. No account required.",
     "repo": "https://github.com/benclawbot/Human-OS",
-    "site": null,
+    "site": "https://human-os.benclawbot.chatgpt.site",
     "category": "Learning, Wellbeing & Outdoors"
   },
   {
