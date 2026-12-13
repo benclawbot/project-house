@@ -395,6 +395,15 @@ export const projects = [
     "category": "Games, Simulations & Engineering Experiments"
   },
   {
+    "id": "afterlight-bathhouse",
+    "room": "games",
+    "name": "Afterlight · The Last Bathhouse",
+    "description": "Walk through a derelict bathhouse in first person, from broken skylights to rainwater and traces of a makeshift home.",
+    "repo": "https://github.com/benclawbot/afterlight-bathhouse",
+    "site": "https://afterlight-bathhouse.benclawbot.chatgpt.site",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "apex-world-circuit",
     "room": "games",
     "name": "Apex World Circuit",
