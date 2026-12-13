@@ -515,6 +515,15 @@ export const projects = [
 
   // Creative tools
   {
+    "id": "d-dj",
+    "room": "creative",
+    "name": "D-DJ",
+    "description": "Mix two techno tracks on stacked beatgrids. Load the open-licensed crate or import your own local MP3s.",
+    "repo": "https://github.com/benclawbot/d-dj",
+    "site": "https://d-dj.benclawbot.chatgpt.site",
+    "category": "Desktop, Media & Creative Tools"
+  },
+  {
     "id": "pressure-deck",
     "room": "creative",
     "name": "Pressure Deck",

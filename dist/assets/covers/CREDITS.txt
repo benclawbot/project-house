@@ -770,3 +770,5 @@ project-follow-up-radar — Original project-specific illustration for The Proje
 rangeboss — Original project-specific illustration for The Project House (./assets/covers/v9-rangeboss.svg)
 twelve-dollar-server-challenge — Original project-specific illustration for The Project House (./assets/covers/v9-twelve-dollar-server-challenge.svg)
 pequalnp-proofs — Original project-specific illustration for The Project House (./assets/covers/v9-pequalnp-proofs.svg)
+
+D-DJ — Original waveform console illustration, https://github.com/benclawbot/d-dj/blob/main/assets/hero.svg

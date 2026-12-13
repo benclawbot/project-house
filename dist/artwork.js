@@ -1,5 +1,6 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
+  "d-dj": {"src": "./assets/covers/d-dj.svg", "width": 1280, "height": 480, "kind": "banner"},
   "medusa": {"src": "./assets/covers/medusa.webp", "width": 1240, "height": 698, "kind": "banner"},
   "zeus": {"src": "./assets/covers/zeus.webp", "width": 1024, "height": 512, "kind": "banner"},
   "fastbot": {"src": "./assets/covers/v9-fastbot.svg", "width": 1200, "height": 540, "kind": "editorial"},
