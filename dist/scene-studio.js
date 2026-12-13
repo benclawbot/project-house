@@ -82,13 +82,14 @@ function choice(project, {select, selected}, className) {
   return button;
 }
 
-function projectIndex(scene, projects, state, name) {
+function projectIndex(scene, projects, state, name, thumbnail) {
   if (!projects.length) return;
   const index = text('section', 'studio-index');
   index.append(text('h2', 'studio-index-title', name));
   const choices = selector(name, 'studio-entries');
   for (const project of projects) {
     const button = choice(project, state, 'studio-index-entry');
+    if (thumbnail) showPhoto(button, thumbnail(project.id));
     button.append(text('span', 'studio-name', project.name));
     if (project.fork) button.append(text('span', 'studio-fork', 'Fork'));
     choices.append(button);
@@ -121,7 +122,7 @@ function renderGames(scene, state, heading) {
   }
   rack.append(rail);
   scene.append(rack);
-  projectIndex(scene, projects.slice(4), state, 'More games & simulations');
+  projectIndex(scene, projects.slice(4), state, 'More games & simulations', art);
 }
 
 function renderCreative(scene, state, heading) {

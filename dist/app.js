@@ -6,7 +6,7 @@ const app=document.querySelector('#app'),home=app.firstElementChild.cloneNode(tr
 const rooms={ai:['AI & developer tools','AI & tools','medusa'],games:['Games & simulations','Games','rosso-corsa'],creative:['Creative tools','Creative','pressure-deck'],research:['Markets & research','Research','faultlight']};
 const priority={games:['rosso-corsa','apex-world-circuit','prism-strike','whitefall'],creative:['pressure-deck','stillroom','photo-review','photobook'],ai:['medusa','zeus'],research:['faultlight','tradeit']};
 const own=(o,k)=>Object.hasOwn(o,k);
-const assetIds=new Set(['rosso-corsa','apex-world-circuit','prism-strike','whitefall','pressure-deck','stillroom','photo-review','photobook','medusa','tradeit','faultlight','creative-table']);
+const assetIds=new Set(['rosso-corsa','apex-world-circuit','prism-strike','whitefall','pressure-deck','stillroom','photo-review','photobook','medusa','tradeit','faultlight','creative-table','little-leaps','slingshot-siege','salt-meadow','tie-breaker','lawn-defense','god-of-small-things','helios-accord','minecraft-world','silkwork','paperclips']);
 const galleryRoutes=['ai','games','creative','research'];
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;};
 const navigate=(url)=>{if(location.hash!==url)location.hash=url;};

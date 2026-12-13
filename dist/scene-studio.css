@@ -194,6 +194,16 @@
   z-index: 1;
 }
 .studio-games .studio-index { background: #221c19; --studio-rule: #eed9c451; }
+.studio-games .studio-index-entry > .studio-photo {
+  flex: none;
+  width: clamp(80px, 32%, 128px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  outline: 1px solid #f6d7b73b;
+  outline-offset: -1px;
+}
+.studio-games .studio-index-entry .studio-name { flex: 1; min-width: 0; }
+.studio-games .studio-index-entry:is(:hover,:focus-visible) > .studio-photo { outline-color: #fbcb7e; }
 .studio-games :is(h2, .studio-index-entry):focus-visible { outline-color: var(--gold); }
 /* Non-illustrated titles use a wider editorial treatment, never another game's art. */
 .studio-games .studio-race:not(:has(> .studio-photo)) { min-height: 0; }
