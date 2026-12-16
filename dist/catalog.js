@@ -386,12 +386,39 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "rift-rush",
+    "room": "games",
+    "name": "Rift Rush",
+    "description": "Pick one of four fighters, chain air combos and land a super in an arcade run or a local duel.",
+    "repo": "https://github.com/benclawbot/rift-rush",
+    "site": "https://rift-rush.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
+    "id": "night-courier",
+    "room": "games",
+    "name": "Night Courier",
+    "description": "Loop your flight trail around stolen gold in Blackout Run, or sling parcels between moons in Classic.",
+    "repo": "https://github.com/benclawbot/night-courier",
+    "site": "https://night-courier.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "rosso-corsa",
     "room": "games",
     "name": "Rosso Corsa",
     "description": "Chase a faster lap in an F40-inspired car across four original circuits. Drive from the cockpit or follow the car.",
     "repo": "https://github.com/benclawbot/rosso-corsa",
     "site": "https://rosso-corsa.benclawbot.chatgpt.site",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
+    "id": "blackglass-white-silt",
+    "room": "games",
+    "name": "BLACKGLASS · White Silt",
+    "description": "A first-person browser game in a snowbound quarry. Restore power and reach the lift, with touch controls for phones.",
+    "repo": "https://github.com/benclawbot/blackglass-white-silt",
+    "site": "https://blackglass-white-silt.benclawbot.chatgpt.site",
     "category": "Games, Simulations & Engineering Experiments"
   },
   {
