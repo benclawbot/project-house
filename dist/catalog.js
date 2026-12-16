@@ -569,6 +569,15 @@ export const projects = [
     "category": "Desktop, Media & Creative Tools"
   },
   {
+    "id": "game-score-mcp",
+    "room": "creative",
+    "name": "GameScore MCP",
+    "description": "A local ACE-Step 1.5 prototype for game soundtracks. Compare four takes, revise a phrase and cut a WAV loop by bar.",
+    "repo": "https://github.com/benclawbot/game-score-mcp",
+    "site": null,
+    "category": "Desktop, Media & Creative Tools"
+  },
+  {
     "id": "stillroom",
     "room": "creative",
     "name": "Stillroom",

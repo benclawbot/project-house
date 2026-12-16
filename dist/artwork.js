@@ -3,6 +3,7 @@ export const artwork = {
   "rift-rush": {"src": "./assets/covers/rift-rush.webp", "width": 1280, "height": 720, "kind": "banner"},
   "night-courier": {"src": "./assets/covers/night-courier.svg", "width": 1440, "height": 580, "kind": "banner"},
   "blackglass-white-silt": {"src": "./assets/covers/blackglass-white-silt.jpg", "width": 1280, "height": 720, "kind": "banner"},
+  "game-score-mcp": {"src": "./assets/covers/game-score-mcp.svg", "width": 1440, "height": 430, "kind": "banner"},
   "d-dj": {"src": "./assets/covers/d-dj.svg", "width": 1280, "height": 480, "kind": "banner"},
   "medusa": {"src": "./assets/covers/medusa.webp", "width": 1240, "height": 698, "kind": "banner"},
   "zeus": {"src": "./assets/covers/zeus.webp", "width": 1024, "height": 512, "kind": "banner"},
