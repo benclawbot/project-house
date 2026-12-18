@@ -386,6 +386,15 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "riftboard-chess",
+    "room": "games",
+    "name": "Riftboard Chess",
+    "description": "Choose a display name and invite a friend to play 3D chess between a space-opera order and a voxel kingdom.",
+    "repo": "https://github.com/benclawbot/riftboard-chess",
+    "site": "https://riftboard-chess.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "rift-rush",
     "room": "games",
     "name": "Rift Rush",

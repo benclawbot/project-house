@@ -112,3 +112,4 @@ blackglass-white-silt	banner	./assets/covers/blackglass-white-silt.jpg	1280	720	
 night-courier	banner	./assets/covers/night-courier.svg	1440	580	https://github.com/benclawbot/night-courier/blob/main/dist/assets/night-courier-banner.svg	21743eaa4a0e4286981aee4ca873540b0c49f994850376f5c0cda389b72b3e6c
 game-score-mcp	banner	./assets/covers/game-score-mcp.svg	1440	430	https://github.com/benclawbot/game-score-mcp/blob/main/docs/hero.svg	744ecc337965d936b0c58f03a4ef8503fe74d5541a8589c46090dafb2237b2a5
 rift-rush	banner	./assets/covers/rift-rush.webp	1280	720	https://github.com/benclawbot/rift-rush/blob/main/docs/neon-heights.webp	22f31eb851ff89d029476ad6973bb0655ae7a5d3a97f120f9dbbd73015e207e8
+riftboard-chess	banner	./assets/covers/riftboard-chess.svg	960	500	https://github.com/benclawbot/riftboard-chess/blob/main/art/banner.svg	b2378dea504bbb0fbde9a2e9ab3605003721bf4a99043e41c800f3b9d21da694

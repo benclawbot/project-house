@@ -1,5 +1,6 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
+  "riftboard-chess": {"src": "./assets/covers/riftboard-chess.svg", "width": 960, "height": 500, "kind": "banner"},
   "rift-rush": {"src": "./assets/covers/rift-rush.webp", "width": 1280, "height": 720, "kind": "banner"},
   "night-courier": {"src": "./assets/covers/night-courier.svg", "width": 1440, "height": 580, "kind": "banner"},
   "blackglass-white-silt": {"src": "./assets/covers/blackglass-white-silt.jpg", "width": 1280, "height": 720, "kind": "banner"},
