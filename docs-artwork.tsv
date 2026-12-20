@@ -1,13 +1,13 @@
 id	kind	file	width	height	source	sha256
 medusa	banner	./assets/covers/medusa-banner.webp	1200	675	https://github.com/benclawbot/Medusa/blob/main/assets/medusa-banner.webp	bbc78b43bd57cae9c868d078246296da324c55d1e3d0f13884abfc1bc691b14c
 zeus	banner	./assets/covers/zeus.webp	1200	675	https://github.com/benclawbot/Zeus/blob/main/docs/assets/zeus-hero-banner.webp	f5e19b60d560beaf9cababc3f3f783d758000c5074c248d509a093fd0f1b8ea1
-fastbot	editorial	./assets/covers/v9-fastbot.svg	1200	540	Original project-specific illustration for The Project House	4ffca7da9a18a15ae01541ce1f3f737916b946e35884a624edec3b0b9b356f8d
-open-brain	banner	./assets/covers/open-brain.webp	1240	827	https://github.com/benclawbot/open-brain/blob/master/docs/assets/openbrain-hero.png	0b298d3a61311136662516e6aa2eaad1bf74e6a6293e377e9ab73c802890b6b4
-personal-ai-evaluator	editorial	./assets/covers/v9-personal-ai-evaluator.svg	1200	540	Original project-specific illustration for The Project House	5554abe296fe6d393bd70e697dee6b1140e0f9b0313fe2ffab4b439b442af879
-iagent-windows	editorial	./assets/covers/v9-iagent-windows.svg	1200	540	Original project-specific illustration for The Project House	2288746469ae5b88c8b2380dfd9e36cfafe6378078338ee261555cd87275a849
+fastbot	banner	./assets/covers/ai-fastbot.webp	1200	675	https://github.com/benclawbot/FastBot/blob/master/assets/project-house-hero.webp	ac58c2d6e6e1f0dd31fdfc8fb7a55bda9b4d42e5aa3ffd0018ba3905c7ec2262
+open-brain	banner	./assets/covers/ai-open-brain.webp	1200	675	https://github.com/benclawbot/open-brain/blob/master/assets/project-house-hero.webp	3c78788f4649a598d9dd9fd803b9546ce958bdd3a2050e13f13e68ce2bd7265f
+personal-ai-evaluator	banner	./assets/covers/ai-personal-ai-evaluator.webp	1200	675	https://github.com/benclawbot/personal-ai-evaluator/blob/main/assets/project-house-hero.webp	f45003aff37b9b12f2079a01e1a726d219f20eee6c3aeb50b79b2cdda55fe01b
+iagent-windows	banner	./assets/covers/ai-iagent-windows.webp	1200	675	https://github.com/benclawbot/iAgent-windows/blob/main/assets/project-house-hero.webp	55abd3a1588fc90f390cf99f5f1bea1c4f5fc7ec285459d2fc061459aef98fa3
 pi-mobile	editorial	./assets/covers/v9-pi-mobile.svg	1200	540	Original project-specific illustration for The Project House	4a42578fcbe0af233649b467e5f956c47429b6997ebc9210f51d2efe2aef915f
-pi-agent-optimus	editorial	./assets/covers/v9-pi-agent-optimus.svg	1200	540	Original project-specific illustration for The Project House	9453d07bc0de21b37a29dc138737301df021ea995045384cc9abfb9cb574037b
-claude-harness	editorial	./assets/covers/v9-claude-harness.svg	1200	540	Original project-specific illustration for The Project House	16a1e42b1f3626aeaa339f1ba78413b97743661b447a4bc5842c4e85506a8f1f
+pi-agent-optimus	banner	./assets/covers/ai-pi-agent-optimus.webp	1200	675	https://github.com/benclawbot/Pi-Agent-Optimus/blob/master/assets/project-house-hero.webp	fb19e6285d93835933a5ec7b8d8d914a989509fe83f854334d3f80b880b3f520
+claude-harness	banner	./assets/covers/ai-claude-harness.webp	1200	675	https://github.com/benclawbot/Claude-Harness/blob/master/assets/project-house-hero.webp	40e56f5911d8b73545ea20ba229598885be3b6d0e9161f515c9b5d206e145326
 ai-harness	editorial	./assets/covers/v9-ai-harness.svg	1200	540	Original project-specific illustration for The Project House	ced7e0b90df0c7f285e30ff5181a29500c04d273e7f7efc2d33b032a2f9b8167
 agent-commit	editorial	./assets/covers/v9-agent-commit.svg	1200	540	Original project-specific illustration for The Project House	718d0a3f5c0b6002d80f44791cd8410f1aff0e53490e44193cb3b4cde81d277e
 chatgpt-goal-extension	editorial	./assets/covers/v9-chatgpt-goal-extension.svg	1200	540	Original project-specific illustration for The Project House	f58c2f4c44fec8ff4718d63c35d1f88ebab21521de4d88cf0cd22a8fe25087dc
