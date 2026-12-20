@@ -2,7 +2,7 @@ import {wirePress} from './press.js?v=19';
 import {wireSignatures} from './signatures.js?v=10';
 import {projects} from './catalog.js?v=21';
 import {renderGallery} from './gallery.js?v=10';
-import {artwork} from './artwork.js?v=24';
+import {artwork} from './artwork.js?v=25';
 const app=document.querySelector('#app'),home=app.firstElementChild.cloneNode(true);
 const rooms={ai:['AI & developer tools','AI & tools','medusa'],games:['Games & simulations','Games','rosso-corsa'],creative:['Creative tools','Creative','pressure-deck'],research:['Markets & research','Research','faultlight']};
 const priority={games:['rosso-corsa','apex-world-circuit','prism-strike','whitefall'],creative:['pressure-deck','stillroom','photo-review','photobook'],ai:['medusa','zeus'],research:['faultlight','tradeit']};
