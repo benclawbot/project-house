@@ -1,6 +1,6 @@
 id	kind	file	width	height	source	sha256
 medusa	banner	./assets/covers/medusa-banner.webp	1200	675	https://github.com/benclawbot/Medusa/blob/main/assets/medusa-banner.webp	bbc78b43bd57cae9c868d078246296da324c55d1e3d0f13884abfc1bc691b14c
-zeus	banner	./assets/covers/zeus.webp	1024	512	https://github.com/benclawbot/Zeus/blob/main/docs/assets/zeus-hero-banner.webp	f634992683f332f9eb0aa2f9bf0c84e641189ecaf2c46e1e76508e6d1ff6e61c
+zeus	banner	./assets/covers/zeus.webp	1200	675	https://github.com/benclawbot/Zeus/blob/main/docs/assets/zeus-hero-banner.webp	f5e19b60d560beaf9cababc3f3f783d758000c5074c248d509a093fd0f1b8ea1
 fastbot	editorial	./assets/covers/v9-fastbot.svg	1200	540	Original project-specific illustration for The Project House	4ffca7da9a18a15ae01541ce1f3f737916b946e35884a624edec3b0b9b356f8d
 open-brain	banner	./assets/covers/open-brain.webp	1240	827	https://github.com/benclawbot/open-brain/blob/master/docs/assets/openbrain-hero.png	0b298d3a61311136662516e6aa2eaad1bf74e6a6293e377e9ab73c802890b6b4
 personal-ai-evaluator	editorial	./assets/covers/v9-personal-ai-evaluator.svg	1200	540	Original project-specific illustration for The Project House	5554abe296fe6d393bd70e697dee6b1140e0f9b0313fe2ffab4b439b442af879

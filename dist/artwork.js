@@ -7,7 +7,7 @@ export const artwork = {
   "game-score-mcp": {"src": "./assets/covers/game-score-mcp.svg", "width": 1440, "height": 430, "kind": "banner"},
   "d-dj": {"src": "./assets/covers/d-dj.svg", "width": 1280, "height": 480, "kind": "banner"},
   "medusa": {"src": "./assets/covers/medusa-banner.webp", "width": 1200, "height": 675, "kind": "banner"},
-  "zeus": {"src": "./assets/covers/zeus.webp", "width": 1024, "height": 512, "kind": "banner"},
+  "zeus": {"src": "./assets/covers/zeus.webp", "width": 1200, "height": 675, "kind": "banner"},
   "fastbot": {"src": "./assets/covers/v9-fastbot.svg", "width": 1200, "height": 540, "kind": "editorial"},
   "open-brain": {"src": "./assets/covers/open-brain.webp", "width": 1240, "height": 827, "kind": "banner"},
   "personal-ai-evaluator": {"src": "./assets/covers/v9-personal-ai-evaluator.svg", "width": 1200, "height": 540, "kind": "editorial"},
