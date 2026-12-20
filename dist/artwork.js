@@ -1,7 +1,7 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
   "riftboard-chess": {"src": "./assets/covers/game-riftboard-chess.webp", "width": 1200, "height": 675, "kind": "banner"},
-  "rift-rush": {"src": "./assets/covers/rift-rush.webp", "width": 1280, "height": 720, "kind": "banner"},
+  "rift-rush": {"src": "./assets/covers/game-rift-rush.webp", "width": 1200, "height": 675, "kind": "banner"},
   "night-courier": {"src": "./assets/covers/game-night-courier.webp", "width": 1200, "height": 675, "kind": "banner"},
   "blackglass-white-silt": {"src": "./assets/covers/blackglass-white-silt.jpg", "width": 1280, "height": 720, "kind": "banner"},
   "game-score-mcp": {"src": "./assets/covers/game-score-mcp.svg", "width": 1440, "height": 430, "kind": "banner"},
