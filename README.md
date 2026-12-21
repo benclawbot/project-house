@@ -6,6 +6,10 @@
 
 An interactive exhibition of @benclawbot’s public projects, in four rooms: AI and developer tools, games and simulations, creative tools, and markets and research. Scroll through the illustrated gallery in each room or search the full index. GitHub opens the source; Open site is shown only for a verified public site.
 
+## Games and simulations
+
+[Long Range FPV](https://project-house.benclawbot.chatgpt.site/#/games/long-range-fpv) is a free-flight drone simulator. [Launch the game](https://long-range-fpv.benclawbot.chatgpt.site/) to fly from a snowbound ridge to Crescent Bay. [View the source, screenshots and setup guide on GitHub](https://github.com/benclawbot/long-range-fpv).
+
 ## Run locally
 
 Serve the static `dist` directory; there is no framework or build step.

@@ -9,7 +9,7 @@ import { wirePress } from '../dist/press.js';
 test('featured game routes have verified destinations and locally credited art', async () => {
   const credits = (await readFile(new URL('../docs-artwork.tsv', import.meta.url), 'utf8'))
     .trimEnd().split('\n').map(row => row.split('\t'));
-  for (const id of ['night-courier', 'rift-rush', 'blackglass-white-silt', 'riftboard-chess']) {
+  for (const id of ['night-courier', 'rift-rush', 'blackglass-white-silt', 'riftboard-chess', 'long-range-fpv']) {
     const games = projects.filter(item => item.id === id);
     assert.equal(games.length, 1);
     assert.equal(games[0].room, 'games');

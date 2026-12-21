@@ -386,6 +386,15 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "long-range-fpv",
+    "room": "games",
+    "name": "Long Range FPV",
+    "description": "Pilot a drone from a snowy summit to the breaking surf. Pick a launch point, set the light and fly in Acro or Assisted mode.",
+    "repo": "https://github.com/benclawbot/long-range-fpv",
+    "site": "https://long-range-fpv.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "riftboard-chess",
     "room": "games",
     "name": "Riftboard Chess",
