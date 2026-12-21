@@ -569,6 +569,15 @@ export const projects = [
 
   // Creative tools
   {
+    "id": "loop-foundry",
+    "room": "creative",
+    "name": "Loop Foundry",
+    "description": "Record a loop, layer a performance with touch pads and knobs, and save the mix as an MP3.",
+    "repo": "https://github.com/benclawbot/loop-foundry",
+    "site": "https://loop-foundry.benclawbot.chatgpt.site/",
+    "category": "Desktop, Media & Creative Tools"
+  },
+  {
     "id": "d-dj",
     "room": "creative",
     "name": "D-DJ",

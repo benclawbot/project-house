@@ -6,6 +6,7 @@ export const artwork = {
   "night-courier": {"src": "./assets/covers/game-night-courier.webp", "width": 1200, "height": 675, "kind": "banner"},
   "blackglass-white-silt": {"src": "./assets/covers/blackglass-white-silt.jpg", "width": 1280, "height": 720, "kind": "banner"},
   "game-score-mcp": {"src": "./assets/covers/creative-game-score-mcp.webp", "width": 1200, "height": 675, "kind": "banner"},
+  "loop-foundry": {"src": "./assets/covers/creative-loop-foundry.webp", "width": 1200, "height": 675, "kind": "banner"},
   "d-dj": {"src": "./assets/covers/creative-d-dj.webp", "width": 1200, "height": 675, "kind": "banner"},
   "medusa": {"src": "./assets/covers/docai-medusa.webp", "width": 1200, "height": 675, "kind": "banner"},
   "zeus": {"src": "./assets/covers/docai-zeus.webp", "width": 1200, "height": 675, "kind": "banner"},
