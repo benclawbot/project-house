@@ -569,6 +569,15 @@ export const projects = [
 
   // Creative tools
   {
+    "id": "infinite-canvas",
+    "room": "creative",
+    "name": "Infinite Canvas",
+    "description": "Explore vivid procedural paintings in both directions, revealing new landscapes hidden inside any detail.",
+    "repo": "https://github.com/benclawbot/infinite-canvas",
+    "site": "https://infinite-canvas.benclawbot.chatgpt.site/",
+    "category": "Desktop, Media & Creative Tools"
+  },
+  {
     "id": "loop-foundry",
     "room": "creative",
     "name": "Loop Foundry",
