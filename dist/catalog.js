@@ -398,7 +398,7 @@ export const projects = [
     "id": "fir-pass-rally",
     "room": "games",
     "name": "Fir Pass Rally",
-    "description": "Race the clock on eight stages, from Welsh mud to Swedish snow. Pick one of four rally cars and drive from the cockpit or chase camera.",
+    "description": "Race the clock across eight stages, from Welsh mud to Swedish snow. Choose one of four rally cars, drive from the cockpit or adjustable chase camera, and watch replays of your own runs.",
     "repo": "https://github.com/benclawbot/fir-pass-rally",
     "site": "https://fir-pass-rally.benclawbot.chatgpt.site/",
     "category": "Games, Simulations & Engineering Experiments"

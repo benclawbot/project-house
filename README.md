@@ -10,7 +10,7 @@ An interactive exhibition of @benclawbot’s public projects, in four rooms: AI 
 
 [Legomania — Brick Festival](https://project-house.benclawbot.chatgpt.site/#/games/legomania) is a miniature stunt racer. [Play the game](https://legomania.benclawbot.chatgpt.site/) or [browse the source](https://github.com/benclawbot/legomania).
 
-[Fir Pass Rally](https://project-house.benclawbot.chatgpt.site/#/games/fir-pass-rally) is an eight-stage rally time trial with four cars. [Play in cockpit or chase view](https://fir-pass-rally.benclawbot.chatgpt.site/) or [browse the source, stage screenshots and maps](https://github.com/benclawbot/fir-pass-rally).
+[Fir Pass Rally](https://project-house.benclawbot.chatgpt.site/#/games/fir-pass-rally) is an eight-stage rally time trial with four cars and actual-run replay. [Play in cockpit or adjustable chase view](https://fir-pass-rally.benclawbot.chatgpt.site/) or [browse the source, stage screenshots and maps](https://github.com/benclawbot/fir-pass-rally).
 
 [Long Range FPV](https://project-house.benclawbot.chatgpt.site/#/games/long-range-fpv) is a free-flight drone simulator. [Launch the game](https://long-range-fpv.benclawbot.chatgpt.site/) to fly from a snowbound ridge to Crescent Bay. [View the source, screenshots and setup guide on GitHub](https://github.com/benclawbot/long-range-fpv).
 

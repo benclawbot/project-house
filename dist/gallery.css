@@ -299,10 +299,9 @@
   .gallery-plate, .gallery-project .project-actions .action { border: 1px solid ButtonText; }
 }
 
-/* Frame the original game capture like a rally programme: road, car and dust
-   stay in view at phone and desktop sizes. Keep the credited image untouched. */
+/* The exact credited 3:1 rally concept-art hero, centered without extra cropping. */
 .gallery-project[data-project-id="fir-pass-rally"] .gallery-plate { aspect-ratio: 3 / 1; }
-.gallery-project[data-project-id="fir-pass-rally"] .gallery-plate img { object-fit: cover; object-position: 50% 82%; }
+.gallery-project[data-project-id="fir-pass-rally"] .gallery-plate img { object-fit: cover; object-position: 50% 50%; }
 
 .gallery-project[data-project-id="legomania"] .gallery-plate { aspect-ratio: 3 / 1; }
 .gallery-project[data-project-id="legomania"] .gallery-plate img { object-fit: cover; object-position: 50% 50%; }
