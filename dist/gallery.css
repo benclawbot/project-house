@@ -303,3 +303,6 @@
    stay in view at phone and desktop sizes. Keep the credited image untouched. */
 .gallery-project[data-project-id="fir-pass-rally"] .gallery-plate { aspect-ratio: 3 / 1; }
 .gallery-project[data-project-id="fir-pass-rally"] .gallery-plate img { object-fit: cover; object-position: 50% 82%; }
+
+.gallery-project[data-project-id="legomania"] .gallery-plate { aspect-ratio: 3 / 1; }
+.gallery-project[data-project-id="legomania"] .gallery-plate img { object-fit: cover; object-position: 50% 50%; }

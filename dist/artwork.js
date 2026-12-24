@@ -1,5 +1,6 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
+  "legomania": {"src": "./assets/covers/game-legomania.webp", "width": 1920, "height": 640, "kind": "banner"},
   "fir-pass-rally": {"src": "./assets/covers/game-fir-pass-rally.jpg", "width": 1440, "height": 810, "kind": "banner"},
   "long-range-fpv": {"src": "./assets/covers/game-long-range-fpv.webp", "width": 1672, "height": 941, "kind": "banner"},
   "riftboard-chess": {"src": "./assets/covers/game-riftboard-chess.webp", "width": 1200, "height": 675, "kind": "banner"},

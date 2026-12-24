@@ -1,4 +1,5 @@
 id	kind	file	width	height	source	sha256
+legomania	banner	./assets/covers/game-legomania.webp	1920	640	https://github.com/benclawbot/legomania/blob/369cb017fe325fd717ab59a1a7c147066ad7b2d6/docs/legomania-hero.webp	a02dd982191140a0235a2663cfc4129e629cf13bdcd154c26a89d60416a31ccd
 fir-pass-rally	banner	./assets/covers/game-fir-pass-rally.jpg	1440	810	https://github.com/benclawbot/fir-pass-rally/blob/main/docs/hero.jpg	5b212315209411c38a5c60d40ca1b49a386485e18a3a8124f5f19c207d71d6e9
 medusa	banner	./assets/covers/docai-medusa.webp	1536	512	https://github.com/benclawbot/Medusa/blob/99858d0e51ee639c72dc8b2a0029b34246f1bdf9/assets/project-house-ai-cover.webp	617ff35716e221cb106d6c8eefbe4e6cf5800a4b6d0f42c40129c5f9a29781f6
 zeus	banner	./assets/covers/docai-zeus.webp	1536	512	https://github.com/benclawbot/Zeus/blob/1d023e506454a7238e655e1040aea9492c3fc35b/assets/project-house-ai-cover.webp	29ca0c7330e32ac4ffc39a0e5d02ba15cf6cf2f880178d925e17b2af30b59611

@@ -386,6 +386,15 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "legomania",
+    "room": "games",
+    "name": "Legomania — Brick Festival",
+    "description": "Race miniature brick cars on twelve closed stunt circuits. Take on rivals, chase time trials, and customize your car and driver in the workshop or design your own track.",
+    "repo": "https://github.com/benclawbot/legomania",
+    "site": "https://legomania.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "fir-pass-rally",
     "room": "games",
     "name": "Fir Pass Rally",
