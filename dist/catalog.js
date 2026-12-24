@@ -386,6 +386,15 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "fir-pass-rally",
+    "room": "games",
+    "name": "Fir Pass Rally",
+    "description": "Race the clock on eight stages, from Welsh mud to Swedish snow. Pick one of four rally cars and drive from the cockpit or chase camera.",
+    "repo": "https://github.com/benclawbot/fir-pass-rally",
+    "site": "https://fir-pass-rally.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "long-range-fpv",
     "room": "games",
     "name": "Long Range FPV",

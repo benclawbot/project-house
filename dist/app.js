@@ -1,11 +1,11 @@
 import {wirePress} from './press.js?v=19';
 import {wireSignatures} from './signatures.js?v=10';
-import {projects} from './catalog.js?v=23';
+import {projects} from './catalog.js?v=24';
 import {renderGallery} from './gallery.js?v=10';
-import {artwork} from './artwork.js?v=37';
+import {artwork} from './artwork.js?v=38';
 const app=document.querySelector('#app'),home=app.firstElementChild.cloneNode(true);
 const rooms={ai:['AI & developer tools','AI & tools','medusa'],games:['Games & simulations','Games','rosso-corsa'],creative:['Creative tools','Creative','pressure-deck'],research:['Markets & research','Research','faultlight']};
-const priority={games:['rosso-corsa','long-range-fpv','apex-world-circuit','prism-strike','whitefall'],creative:['pressure-deck','stillroom','photo-review','photobook'],ai:['medusa','zeus'],research:['faultlight','tradeit']};
+const priority={games:['rosso-corsa','fir-pass-rally','long-range-fpv','apex-world-circuit','prism-strike','whitefall'],creative:['pressure-deck','stillroom','photo-review','photobook'],ai:['medusa','zeus'],research:['faultlight','tradeit']};
 const own=(o,k)=>Object.hasOwn(o,k);
 const galleryRoutes=['ai','games','creative','research'];
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;};
