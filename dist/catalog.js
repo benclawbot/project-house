@@ -398,7 +398,7 @@ export const projects = [
     "id": "fir-pass-rally",
     "room": "games",
     "name": "Rally World",
-    "description": "Explore a 576 km² open world with 562 road sections (~458 km), 12 lakes, 11 regions, varied terrain elevation, dynamic weather and a full day/night cycle in one real hour. Drive two additional road cars and encounter roaming traffic. Or race eight WRC-inspired timed stages, from Welsh mud to Swedish snow, in four rally cars with adjustable cockpit and chase cameras and replays of your own runs.",
+    "description": "Explore a 576 km² open world with 562 road sections (~428 km), 12 lakes, 11 regions, varied terrain elevation, dynamic weather and a full day/night cycle in one real hour. Drive two additional road cars and encounter roaming BMW M4 and Ferrari LaFerrari traffic across refreshed environments, 313 rounded junctions and wider main roads. Or race eight WRC-inspired timed stages, from Welsh mud to Swedish snow, in four rally cars with adjustable cockpit and chase cameras and replays of your own runs.",
     "repo": "https://github.com/benclawbot/rally-world",
     "site": "https://fir-pass-rally.benclawbot.chatgpt.site/",
     "category": "Games, Simulations & Engineering Experiments"
