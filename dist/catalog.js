@@ -397,9 +397,9 @@ export const projects = [
   {
     "id": "fir-pass-rally",
     "room": "games",
-    "name": "Fir Pass Rally",
-    "description": "Race the clock across eight stages, from Welsh mud to Swedish snow. Choose one of four rally cars, including the 1998 Subaru Impreza 22B STi with its authentic right-hand-drive cockpit. Switch to the adjustable chase camera, and watch replays of your own runs.",
-    "repo": "https://github.com/benclawbot/fir-pass-rally",
+    "name": "Rally World",
+    "description": "Explore a 576 km² open world with 562 road sections (~458 km), 12 lakes, 11 regions, varied terrain elevation, dynamic weather and a full day/night cycle in one real hour. Drive two additional road cars and encounter roaming traffic. Or race eight WRC-inspired timed stages, from Welsh mud to Swedish snow, in four rally cars with adjustable cockpit and chase cameras and replays of your own runs.",
+    "repo": "https://github.com/benclawbot/rally-world",
     "site": "https://fir-pass-rally.benclawbot.chatgpt.site/",
     "category": "Games, Simulations & Engineering Experiments"
   },

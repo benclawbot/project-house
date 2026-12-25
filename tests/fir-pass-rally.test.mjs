@@ -6,17 +6,17 @@ import {projects} from '../dist/catalog.js';
 import {artwork} from '../dist/artwork.js';
 
 const id = 'fir-pass-rally';
-const repo = 'https://github.com/benclawbot/' + id;
+const repo = 'https://github.com/benclawbot/rally-world';
 const site = 'https://' + id + '.benclawbot.chatgpt.site/';
 const read = (path, encoding) => readFile(new URL('../' + path, import.meta.url), encoding);
 
-test('Fir Pass Rally has exactly one Games entry and both public destinations', async () => {
+test('Rally World has exactly one Games entry and both public destinations', async () => {
   const found = projects.filter(p => p.id === id || p.repo === repo || p.site === site);
   assert.equal(found.length, 1);
   const [game] = found;
   assert.deepEqual([game.id, game.room, game.name, game.category, game.repo, game.site],
-    [id, 'games', 'Fir Pass Rally', 'Games, Simulations & Engineering Experiments', repo, site]);
-  for (const fact of ['eight stages', 'four rally cars', 'cockpit', 'adjustable chase', 'replays of your own runs'])
+    [id, 'games', 'Rally World', 'Games, Simulations & Engineering Experiments', repo, site]);
+  for (const fact of ['576 km²', '562 road sections', '~458 km', '12 lakes', '11 regions', 'varied terrain elevation', 'two additional road cars', 'roaming traffic', 'dynamic weather', 'full day/night cycle in one real hour', 'eight WRC-inspired timed stages', 'four rally cars', 'cockpit', 'chase cameras', 'replays of your own runs'])
     assert.ok(game.description.includes(fact));
   const readme = await read('README.md', 'utf8');
   for (const url of [repo, site, 'https://project-house.benclawbot.chatgpt.site/#/games/' + id])
