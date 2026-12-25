@@ -16,7 +16,7 @@ test('Rally World has exactly one Games entry and both public destinations', asy
   const [game] = found;
   assert.deepEqual([game.id, game.room, game.name, game.category, game.repo, game.site],
     [id, 'games', 'Rally World', 'Games, Simulations & Engineering Experiments', repo, site]);
-  for (const fact of ['576 km²', '562 road sections', '~428 km', '12 lakes', '11 regions', 'varied terrain elevation', 'two additional road cars', 'BMW M4', 'Ferrari LaFerrari traffic', '313 rounded junctions', 'wider main roads', 'refreshed environments', 'dynamic weather', 'full day/night cycle in one real hour', 'eight WRC-inspired timed stages', 'four rally cars', 'cockpit', 'chase cameras', 'replays of your own runs'])
+  for (const fact of ['576 km²', '562 road sections', '~428 km', '12 lakes', 'natural shorelines', 'real scene reflections', 'layered scan-based PBR terrain and roads', 'instanced foliage', 'HDR lighting', '11 regions', 'varied terrain elevation', 'two additional road cars', 'BMW M4', 'Ferrari LaFerrari traffic', '313 rounded junctions', 'wider main roads', 'refreshed environments', 'dynamic weather', 'full day/night cycle in one real hour', 'eight WRC-inspired timed stages', 'four rally cars', 'cockpit', 'chase cameras', 'replays of your own runs'])
     assert.ok(game.description.includes(fact));
   const readme = await read('README.md', 'utf8');
   for (const url of [repo, site, 'https://project-house.benclawbot.chatgpt.site/#/games/' + id])
