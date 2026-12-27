@@ -404,6 +404,15 @@ export const projects = [
     "category": "Games, Simulations & Engineering Experiments"
   },
   {
+    "id": "caruggi-downhill",
+    "room": "games",
+    "name": "Caruggi Downhill",
+    "description": "V6 World Tour: race your ghost on six first-person descents, from four urban courses in Genoa, Valparaíso, Taxco and Lisbon to new Swiss alpine and Canadian forest trails. Genoa drops 279 m over 2.2 km and 14 sectors. Choose Gravity DH or Enduro, practise jumps and tricks, compare live splits and replay your best runs.",
+    "repo": "https://github.com/benclawbot/caruggi-downhill",
+    "site": "https://caruggi-downhill.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "long-range-fpv",
     "room": "games",
     "name": "Long Range FPV",

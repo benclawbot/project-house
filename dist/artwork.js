@@ -2,6 +2,7 @@
 export const artwork = {
   "legomania": {"src": "./assets/covers/game-legomania.webp", "width": 1920, "height": 640, "kind": "banner"},
   "fir-pass-rally": {"src": "./assets/covers/game-fir-pass-rally-b05fce0d0289ae99.jpg", "width": 1920, "height": 640, "kind": "banner"},
+  "caruggi-downhill": {"src": "./assets/covers/game-caruggi-downhill-v6-edfcadeb.webp", "width": 1280, "height": 720, "kind": "banner"},
   "long-range-fpv": {"src": "./assets/covers/game-long-range-fpv.webp", "width": 1672, "height": 941, "kind": "banner"},
   "riftboard-chess": {"src": "./assets/covers/game-riftboard-chess.webp", "width": 1200, "height": 675, "kind": "banner"},
   "rift-rush": {"src": "./assets/covers/game-rift-rush.webp", "width": 1200, "height": 675, "kind": "banner"},
