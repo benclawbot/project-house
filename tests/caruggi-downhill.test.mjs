@@ -8,7 +8,7 @@ const id='caruggi-downhill',repo='https://github.com/benclawbot/'+id,site='https
 test('the six-course World Tour has one game-room entry, permanent link and both public destinations',async()=>{
  const [item,...rest]=projects.filter(p=>p.id===id);assert.ok(item);assert.equal(rest.length,0);
  assert.deepEqual([item.name,item.room,item.category,item.repo,item.site],['Caruggi Downhill','games','Games, Simulations & Engineering Experiments',repo,site]);
- assert.match(item.description,/V6 World Tour/);assert.match(item.description,/six first-person descents/);assert.match(item.description,/Swiss alpine and Canadian forest trails/);assert.match(item.description,/Gravity DH or Enduro/);assert.match(item.description,/2\.2 km/);assert.match(item.description,/279 m/);assert.match(item.description,/14 sectors/);
+ assert.match(item.description,/V7 Eroded Mountains/);assert.match(item.description,/six first-person descents/);assert.match(item.description,/Alpine Ridge/);assert.match(item.description,/Cedar Basin/);assert.match(item.description,/Gravity DH or Enduro/);assert.match(item.description,/2\.2 km/);assert.match(item.description,/279 m/);assert.match(item.description,/14 sectors/);
  const readme=await readFile(new URL('../README.md',import.meta.url),'utf8');
  assert.ok(readme.includes('#/games/'+id));assert.ok(readme.includes(repo));assert.ok(readme.includes(site));
 });
@@ -18,5 +18,5 @@ test('the game cover is landscape, stored locally and matches a credited project
  assert.deepEqual(artwork[id],{src,width:+w,height:+h,kind});assert.ok(['banner','editorial'].includes(kind));assert.ok(src.startsWith('./assets/covers/'));
  assert.ok(+w>=1200&&Math.abs(+w/+h-16/9)<.012);assert.ok(source.startsWith(repo+'/blob/'));
  const bytes=await readFile(new URL('../dist/'+src,import.meta.url));assert.equal(bytes.toString('ascii',8,12),'WEBP');
- assert.equal(createHash('sha256').update(bytes).digest('hex'),sha256);assert.equal(sha256,'edfcadeb9ae8750e89cc168794f287d23bf293f8e038622cdbda0b1ec5df1677');assert.deepEqual([+w,+h],[1280,720]);
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),sha256);assert.equal(sha256,'1208a10dc5c457dd20dfd3cb802a2365a3a3c9241c10594254401dea9dd1e454');assert.deepEqual([+w,+h],[1920,1080]);
 });
