@@ -8,6 +8,8 @@ An interactive exhibition of @benclawbot’s public projects, in four rooms: AI 
 
 ## Knowledge and research
 
+[PaperBoy](https://project-house.benclawbot.chatgpt.site/#/research/paperboy) is a personal RSS newspaper for AI, technology, crypto or any topic. [Open PaperBoy](https://nocturne-news.benclawbot.chatgpt.site/) with ChatGPT sign-in or [browse the public source](https://github.com/benclawbot/PaperBoy). Reading libraries remain account-private. The gallery cover is an original editorial illustration.
+
 [Smarter AI](https://project-house.benclawbot.chatgpt.site/#/research/smarter-ai) connects ideas from books, thinkers and current research. [Explore the feed](https://smarter-ai.benclawbot.chatgpt.site/) or [browse the source](https://github.com/benclawbot/Smarter-AI). The cover is an original editorial illustration, not an app screenshot.
 
 ## Games and simulations

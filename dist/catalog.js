@@ -842,6 +842,15 @@ export const projects = [
 
   // Markets & research
   {
+    "id": "paperboy",
+    "room": "research",
+    "name": "PaperBoy",
+    "description": "Read a personal newspaper for AI, technology, crypto or any topic. Follow RSS sources, discover new feeds and save your favourite stories. Sign in with ChatGPT to keep your library private.",
+    "repo": "https://github.com/benclawbot/PaperBoy",
+    "site": "https://nocturne-news.benclawbot.chatgpt.site/",
+    "category": "Productivity, Work & Knowledge"
+  },
+  {
     "id": "smarter-ai",
     "room": "research",
     "name": "Smarter AI",

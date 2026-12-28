@@ -1,4 +1,5 @@
 id	kind	file	width	height	source	sha256
+paperboy	banner	./assets/covers/research-paperboy.webp	1200	675	https://github.com/benclawbot/PaperBoy/blob/main/docs/images/project-house-research-hero.webp	9e8385229442cfb2ea0b5ecd15cae582ed451d063e646be9d280eb3dca64bc06
 smarter-ai	banner	./assets/covers/research-smarter-ai.webp	1200	675	https://github.com/benclawbot/Smarter-AI/blob/main/docs/project-house-research-hero.webp	6a924b65305fd39f2989681d77cb2dcdb80c17bea9ecd507bf99bc4bf22694e3
 legomania	banner	./assets/covers/game-legomania.webp	1920	640	https://github.com/benclawbot/legomania/blob/369cb017fe325fd717ab59a1a7c147066ad7b2d6/docs/legomania-hero.webp	a02dd982191140a0235a2663cfc4129e629cf13bdcd154c26a89d60416a31ccd
 fir-pass-rally	banner	./assets/covers/game-fir-pass-rally-b05fce0d0289ae99.jpg	1920	640	https://github.com/benclawbot/rally-world/blob/main/docs/hero.jpg	b05fce0d0289ae99d66cc3f1f7ffeae53497d8fb101788fe1b24029627195c11

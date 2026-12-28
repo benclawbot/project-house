@@ -1,5 +1,6 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
+  "paperboy": {"src": "./assets/covers/research-paperboy.webp", "width": 1200, "height": 675, "kind": "banner"},
   "smarter-ai": {"src": "./assets/covers/research-smarter-ai.webp", "width": 1200, "height": 675, "kind": "banner"},
   "legomania": {"src": "./assets/covers/game-legomania.webp", "width": 1920, "height": 640, "kind": "banner"},
   "fir-pass-rally": {"src": "./assets/covers/game-fir-pass-rally-b05fce0d0289ae99.jpg", "width": 1920, "height": 640, "kind": "banner"},
