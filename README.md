@@ -6,6 +6,10 @@
 
 An interactive exhibition of @benclawbot’s public projects, in four rooms: AI and developer tools, games and simulations, creative tools, and markets and research. Scroll through the illustrated gallery in each room or search the full index. GitHub opens the source; Open site is shown only for a verified public site.
 
+## Knowledge and research
+
+[Smarter AI](https://project-house.benclawbot.chatgpt.site/#/research/smarter-ai) connects ideas from books, thinkers and current research. [Explore the feed](https://smarter-ai.benclawbot.chatgpt.site/) or [browse the source](https://github.com/benclawbot/Smarter-AI). The cover is an original editorial illustration, not an app screenshot.
+
 ## Games and simulations
 
 [Legomania — Brick Festival](https://project-house.benclawbot.chatgpt.site/#/games/legomania) is a miniature stunt racer. [Play the game](https://legomania.benclawbot.chatgpt.site/) or [browse the source](https://github.com/benclawbot/legomania).

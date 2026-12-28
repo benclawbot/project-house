@@ -842,6 +842,15 @@ export const projects = [
 
   // Markets & research
   {
+    "id": "smarter-ai",
+    "room": "research",
+    "name": "Smarter AI",
+    "description": "Follow one good idea from an old book into today’s research. Read linked notes and book summaries, save the useful ones and trace related ideas through a knowledge tree.",
+    "repo": "https://github.com/benclawbot/Smarter-AI",
+    "site": "https://smarter-ai.benclawbot.chatgpt.site/",
+    "category": "Productivity, Work & Knowledge"
+  },
+  {
     "id": "faultlight",
     "room": "research",
     "name": "Faultlight",
