@@ -605,6 +605,15 @@ export const projects = [
     "category": "Desktop, Media & Creative Tools"
   },
   {
+    "id": "youblood",
+    "room": "creative",
+    "name": "YouBlood",
+    "description": "Play YouTube playlists, keep favorites on this device and jump between videos in the queue. Switch to local audio for sound-reactive visuals.",
+    "repo": "https://github.com/benclawbot/YouBlood",
+    "site": "https://youblood.benclawbot.chatgpt.site/",
+    "category": "Desktop, Media & Creative Tools"
+  },
+  {
     "id": "loop-foundry",
     "room": "creative",
     "name": "Loop Foundry",

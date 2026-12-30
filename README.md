@@ -6,6 +6,10 @@
 
 An interactive exhibition of @benclawbot’s public projects, in four rooms: AI and developer tools, games and simulations, creative tools, and markets and research. Scroll through the illustrated gallery in each room or search the full index. GitHub opens the source; Open site is shown only for a verified public site.
 
+## Creative tools
+
+[YouBlood](https://project-house.benclawbot.chatgpt.site/#/creative/youblood) is a YouTube playlist player with a personal library, queue and visualizer. [Open YouBlood](https://youblood.benclawbot.chatgpt.site/) or [explore the Bloodify fork](https://github.com/benclawbot/YouBlood).
+
 ## Knowledge and research
 
 [PaperBoy](https://project-house.benclawbot.chatgpt.site/#/research/paperboy) is a personal RSS newspaper for AI, technology, crypto or any topic. [Open PaperBoy](https://nocturne-news.benclawbot.chatgpt.site/) with ChatGPT sign-in or [browse the public source](https://github.com/benclawbot/PaperBoy). Reading libraries remain account-private. The gallery cover is an original editorial illustration.
