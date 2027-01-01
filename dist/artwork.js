@@ -1,5 +1,6 @@
 // Local project art; provenance and checksums are in docs-artwork.tsv.
 export const artwork = {
+  "spillway-nine": {"src":"./assets/covers/game-spillway-nine.jpg","width":1600,"height":900,"kind":"banner"},
   "youblood": {"src":"./assets/covers/creative-youblood.webp","width":2172,"height":724,"kind":"banner"},
   "paperboy": {"src": "./assets/covers/research-paperboy.webp", "width": 1200, "height": 675, "kind": "banner"},
   "smarter-ai": {"src": "./assets/covers/research-smarter-ai.webp", "width": 1200, "height": 675, "kind": "banner"},

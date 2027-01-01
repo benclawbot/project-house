@@ -458,6 +458,15 @@ export const projects = [
     "category": "Games, Simulations & Engineering Experiments"
   },
   {
+    "id": "spillway-nine",
+    "room": "games",
+    "name": "Spillway Nine",
+    "description": "An atmospheric first-person browser game in an alpine industrial valley, with detailed weathered materials, dramatic mountain scenery and real-time 3D rendering.",
+    "repo": "https://github.com/benclawbot/spillway-nine",
+    "site": "https://spillway-nine.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "blackglass-white-silt",
     "room": "games",
     "name": "BLACKGLASS · White Silt",
