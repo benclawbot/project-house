@@ -18,6 +18,8 @@ An interactive exhibition of @benclawbot’s public projects, in four rooms: AI 
 
 ## Games and simulations
 
+[Pulsebound — Immune Defense](https://project-house.benclawbot.chatgpt.site/#/games/pulsebound) follows an outbreak from the skin to the heart. Deploy eight kinds of immune cells and learn to counter returning threats across 30 missions. [Play Pulsebound](https://pulsebound-immune-defense.benclawbot.chatgpt.site/) or [explore the source and replays](https://github.com/benclawbot/pulsebound).
+
 [Legomania — Brick Festival](https://project-house.benclawbot.chatgpt.site/#/games/legomania) is a miniature stunt racer. [Play the game](https://legomania.benclawbot.chatgpt.site/) or [browse the source](https://github.com/benclawbot/legomania).
 
 [Rally World](https://project-house.benclawbot.chatgpt.site/#/games/fir-pass-rally) offers two driving modes: a 576 km² open world with 562 road sections (~428 km), 12 lakes, 11 regions, varied terrain elevation, dynamic weather and a full in-game day/night cycle every real hour; or eight WRC-inspired timed stages with four rally cars and actual-run replay. V63 refreshes the open world with natural shorelines, real scene reflections, shallow-water materials, varied scan-based PBR terrain and road surfaces, instanced foliage and HDR lighting. Drive two additional road cars, encounter roaming BMW M4 and Ferrari LaFerrari traffic, and explore 313 rounded junctions and wider main roads. [Play in cockpit or adjustable chase view](https://fir-pass-rally.benclawbot.chatgpt.site/) or [browse the source, stage screenshots and maps](https://github.com/benclawbot/rally-world).

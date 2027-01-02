@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {projects} from '../dist/catalog.js';
+import {artwork} from '../dist/artwork.js';
+test('Pulsebound has one games listing, a public play link and a credited 3:1 banner',async()=>{
+ const entries=projects.filter(p=>p.id==='pulsebound'||p.repo==='https://github.com/benclawbot/pulsebound');
+ assert.equal(entries.length,1);
+ assert.equal(entries[0].room,'games');
+ assert.equal(entries[0].site,'https://pulsebound-immune-defense.benclawbot.chatgpt.site/');
+ assert.equal(entries[0].repo,'https://github.com/benclawbot/pulsebound');
+ const a=artwork.pulsebound;
+ assert.deepEqual([a.width,a.height,a.kind],[2172,724,'banner']);
+ const bytes=await readFile(new URL('../dist/'+a.src,import.meta.url));
+ const ledger=await readFile(new URL('../docs-artwork.tsv',import.meta.url),'utf8');
+ const row=ledger.split('\n').find(s=>s.startsWith('pulsebound\t')).split('\t');
+ assert.equal(row[2],a.src);
+ assert.equal(row[5],entries[0].repo+'/blob/main/docs/pulsebound-hero.webp');
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),row[6]);
+});

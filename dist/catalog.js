@@ -386,6 +386,15 @@ export const projects = [
 
   // Games & simulations
   {
+    "id": "pulsebound",
+    "room": "games",
+    "name": "Pulsebound — Immune Defense",
+    "description": "Stop an outbreak from reaching the heart in this 2.5D tower defense game. Mark a swarm with antibodies, trigger a chain reaction and move a guardian to catch the stragglers. Defend six regions of the body across 30 missions and 266 waves.",
+    "repo": "https://github.com/benclawbot/pulsebound",
+    "site": "https://pulsebound-immune-defense.benclawbot.chatgpt.site/",
+    "category": "Games, Simulations & Engineering Experiments"
+  },
+  {
     "id": "legomania",
     "room": "games",
     "name": "Legomania — Brick Festival",
